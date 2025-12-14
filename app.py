@@ -14,6 +14,7 @@ import plotly.graph_objs as go
 from services.cache import get_or_set, get_cache_info
 from adapters.yahoo_adapter import fetch_timeseries
 from adapters.finviz_adapter import fetch_snapshot
+from pages import sector_highs
 
 # Configure logging
 logging.basicConfig(
@@ -40,103 +41,28 @@ PERIODS = ["1M", "3M", "6M", "1Y", "5Y"]
 
 # App layout
 app.layout = dbc.Container([
+    dcc.Location(id='url', refresh=False),
+    
+    # Navigation Bar
     dbc.Row([
         dbc.Col([
-            html.H1("📈 Stock Storm View", className="text-center mb-4 mt-4"),
+            dbc.Nav([
+                dbc.NavItem(dbc.NavLink("Dashboard", href="/", id="nav-dashboard", active=True)),
+                dbc.NavItem(dbc.NavLink("52 Week Highs by Sector", href="/sector-highs", id="nav-sector-highs")),
+            ], pills=True, className="mb-3 mt-3")
+        ])
+    ]),
+    
+    dbc.Row([
+        dbc.Col([
+            html.H1("📈 Stock Storm View", className="text-center mb-4"),
             html.P("Real-time market data from Yahoo Finance & Finviz", 
-                   className="text-center text-muted mb-4")
+                   className="text-center text-muted mb-4", id="page-subtitle")
         ])
     ]),
     
-    # Controls
-    dbc.Row([
-        dbc.Col([
-            dbc.Card([
-                dbc.CardBody([
-                    dbc.Row([
-                        dbc.Col([
-                            dbc.Label("Ticker Symbol"),
-                            dbc.Input(
-                                id="ticker-input",
-                                type="text",
-                                value=DEFAULT_TICKER,
-                                placeholder="Enter ticker (e.g., SPY)",
-                                className="mb-2"
-                            )
-                        ], width=12, md=4),
-                        
-                        dbc.Col([
-                            dbc.Label("Time Period"),
-                            dcc.Dropdown(
-                                id="period-dropdown",
-                                options=[{"label": p, "value": p} for p in PERIODS],
-                                value="1Y",
-                                clearable=False,
-                                className="mb-2"
-                            )
-                        ], width=12, md=3),
-                        
-                        dbc.Col([
-                            dbc.Label("Quick Select"),
-                            dbc.ButtonGroup([
-                                dbc.Button(t, id=f"btn-{t}", size="sm", outline=True, color="primary")
-                                for t in QUICK_TICKERS
-                            ], className="d-flex flex-wrap")
-                        ], width=12, md=5)
-                    ]),
-                    
-                    dbc.Row([
-                        dbc.Col([
-                            dbc.Button(
-                                "🔄 Refresh Data",
-                                id="refresh-btn",
-                                color="success",
-                                className="mt-3 w-100"
-                            )
-                        ], width=12, md=3)
-                    ])
-                ])
-            ], className="mb-4")
-        ])
-    ]),
-    
-    # Status row
-    dbc.Row([
-        dbc.Col([
-            html.Div(id="status-display", className="mb-3")
-        ])
-    ]),
-    
-    # Data panels
-    dbc.Row([
-        dbc.Col([
-            dbc.Card([
-                dbc.CardHeader(html.H5("📊 Yahoo Finance - Price Chart")),
-                dbc.CardBody([
-                    dcc.Loading(
-                        id="loading-yahoo",
-                        type="default",
-                        children=html.Div(id="yahoo-chart")
-                    )
-                ])
-            ], className="mb-4")
-        ], width=12)
-    ]),
-    
-    dbc.Row([
-        dbc.Col([
-            dbc.Card([
-                dbc.CardHeader(html.H5("📋 Finviz - Snapshot & Performance")),
-                dbc.CardBody([
-                    dcc.Loading(
-                        id="loading-finviz",
-                        type="default",
-                        children=html.Div(id="finviz-snapshot")
-                    )
-                ])
-            ], className="mb-4")
-        ], width=12)
-    ]),
+    # Page content (will be replaced based on URL)
+    html.Div(id='page-content', children=[]),
     
     # Footer
     dbc.Row([
@@ -150,6 +76,129 @@ app.layout = dbc.Container([
         ])
     ])
 ], fluid=True)
+
+
+# Routing callback
+@app.callback(
+    [Output('page-content', 'children'),
+     Output('page-subtitle', 'children')],
+    Input('url', 'pathname')
+)
+def display_page(pathname):
+    """Route to different pages based on URL."""
+    if pathname == '/sector-highs':
+        return sector_highs.get_layout(), "52 Week Highs by Sector Analysis"
+    else:
+        # Default dashboard content
+        return get_dashboard_layout(), "Real-time market data from Yahoo Finance & Finviz"
+
+
+# Navigation active state callback
+@app.callback(
+    [Output('nav-dashboard', 'active'),
+     Output('nav-sector-highs', 'active')],
+    Input('url', 'pathname')
+)
+def update_nav_active(pathname):
+    """Update navigation active state based on current page."""
+    if pathname == '/sector-highs':
+        return False, True
+    return True, False
+
+
+def get_dashboard_layout():
+    """Return the dashboard page layout."""
+    return [
+        # Controls
+        dbc.Row([
+            dbc.Col([
+                dbc.Card([
+                    dbc.CardBody([
+                        dbc.Row([
+                            dbc.Col([
+                                dbc.Label("Ticker Symbol"),
+                                dbc.Input(
+                                    id="ticker-input",
+                                    type="text",
+                                    value=DEFAULT_TICKER,
+                                    placeholder="Enter ticker (e.g., SPY)",
+                                    className="mb-2"
+                                )
+                            ], width=12, md=4),
+                            
+                            dbc.Col([
+                                dbc.Label("Time Period"),
+                                dcc.Dropdown(
+                                    id="period-dropdown",
+                                    options=[{"label": p, "value": p} for p in PERIODS],
+                                    value="1Y",
+                                    clearable=False,
+                                    className="mb-2"
+                                )
+                            ], width=12, md=3),
+                            
+                            dbc.Col([
+                                dbc.Label("Quick Select"),
+                                dbc.ButtonGroup([
+                                    dbc.Button(t, id=f"btn-{t}", size="sm", outline=True, color="primary")
+                                    for t in QUICK_TICKERS
+                                ], className="d-flex flex-wrap")
+                            ], width=12, md=5)
+                        ]),
+                        
+                        dbc.Row([
+                            dbc.Col([
+                                dbc.Button(
+                                    "🔄 Refresh Data",
+                                    id="refresh-btn",
+                                    color="success",
+                                    className="mt-3 w-100"
+                                )
+                            ], width=12, md=3)
+                        ])
+                    ])
+                ], className="mb-4")
+            ])
+        ]),
+        
+        # Status row
+        dbc.Row([
+            dbc.Col([
+                html.Div(id="status-display", className="mb-3")
+            ])
+        ]),
+        
+        # Data panels
+        dbc.Row([
+            dbc.Col([
+                dbc.Card([
+                    dbc.CardHeader(html.H5("📊 Yahoo Finance - Price Chart")),
+                    dbc.CardBody([
+                        dcc.Loading(
+                            id="loading-yahoo",
+                            type="default",
+                            children=html.Div(id="yahoo-chart")
+                        )
+                    ])
+                ], className="mb-4")
+            ], width=12)
+        ]),
+        
+        dbc.Row([
+            dbc.Col([
+                dbc.Card([
+                    dbc.CardHeader(html.H5("📋 Finviz - Snapshot & Performance")),
+                    dbc.CardBody([
+                        dcc.Loading(
+                            id="loading-finviz",
+                            type="default",
+                            children=html.Div(id="finviz-snapshot")
+                        )
+                    ])
+                ], className="mb-4")
+            ], width=12)
+        ]),
+    ]
 
 
 # Callbacks for quick ticker buttons
