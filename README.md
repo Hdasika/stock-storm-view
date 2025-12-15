@@ -1,352 +1,324 @@
-# Stock Storm View 📈
+# 📈 Stock Storm View
 
-A production-ready, minimal Dash dashboard for stock market data visualization. Pulls real-time data from **Yahoo Finance** and **Finviz**, deployable to **Heroku Basic** with zero paid add-ons.
+A production-ready Dash application for analyzing stock market data with real-time insights and momentum tracking.
 
----
+## 🚀 Features
 
-## What This App Does
+### 1. **Dashboard** (Home Page)
+- Real-time stock price charts from Yahoo Finance
+- Finviz snapshot integration
+- Multiple timeframe analysis (1M, 3M, 6M, 1Y, 5Y)
+- Interactive Plotly charts
 
-Stock Storm View provides a clean, single-page dashboard to track stock/index trends. Enter any ticker (SPY, QQQ, ^GSPC, etc.), select a time range, and view:
-- **Yahoo Finance**: Historical price charts with MA(20) and MA(50) overlays
-- **Finviz**: Snapshot metrics and performance data (1W/1M/3M/6M/1Y returns)
+### 2. **52 Week Highs by Sector**
+- Tracks S&P 500 stocks hitting 52-week highs
+- Sector-by-sector breakdown
+- Week-over-week comparison
+- Parallel processing for fast data fetching (503 stocks in <1 minute)
+- Downloadable reports (JSON & HTML)
+- Complete transparency: see all 503 stocks analyzed
 
-All data is cached in-memory (15-min TTL by default) to minimize API calls and stay within Heroku Basic's resource limits.
+### 3. **🎯 Stock Magic** (Momentum Analysis)
+- Analyzes stock picks from Stockbee Momentum 50
+- Performance tracking before/after pick date
+- Event-aligned charts (normalized to pick date)
+- Before vs After comparison
+- Configurable N-days window (1, 3, 5, 10, 20 days)
+- Ticker filtering
+- Auto-syncs with Google Sheets
 
----
+## 📊 Data Sources
 
-## Repo Structure
+- **Yahoo Finance** (yfinance): Historical prices, 52-week highs
+- **Finviz**: Market snapshots
+- **Stockbee Momentum 50**: Google Sheets integration for stock picks
+
+## 🛠️ Tech Stack
+
+- **Framework**: Dash + Dash Bootstrap Components
+- **Data**: pandas, yfinance
+- **Charts**: Plotly
+- **Caching**: TTL cache (15-minute expiry)
+- **Deployment**: Heroku-ready
+
+## 📁 Project Structure
 
 ```
 stock_storm_view/
-├── app.py                      # Main Dash application + callbacks
-├── requirements.txt            # Python dependencies
-├── runtime.txt                 # Heroku Python version
-├── Procfile                    # Heroku process configuration
-├── .gitignore                  # Git ignore patterns
-├── services/
-│   └── cache.py               # In-memory TTL cache (cachetools)
+├── app.py                      # Main application
+├── pages/
+│   ├── sector_highs.py        # 52-week highs page
+│   └── stock_magic.py         # Momentum analysis page
 ├── adapters/
-│   ├── yahoo_adapter.py       # Yahoo Finance data fetcher
-│   └── finviz_adapter.py      # Finviz web scraper
-└── README.md                   # This file
+│   ├── yahoo_adapter.py       # Yahoo Finance integration
+│   ├── finviz_adapter.py      # Finviz integration
+│   └── sector_highs_adapter.py # S&P 500 sector analysis
+├── services/
+│   └── cache.py               # TTL caching service
+├── data/
+│   ├── stock_list/
+│   │   └── sp500.csv          # S&P 500 stock list
+│   ├── stock_picks.csv        # Momentum picks (auto-updated)
+│   └── sector_cache.json      # Sector info cache
+├── parse_momentum_sheet.py    # Google Sheets parser
+└── requirements.txt           # Python dependencies
 ```
 
----
+## 🚀 Quick Start
 
-## Local Setup
-
-### Prerequisites
-- Python 3.11+ installed
-- `pip` and `venv` available
-
-### Installation & Run
+### Installation
 
 ```bash
-# 1. Clone or navigate to the repo
+# Clone the repository
+git clone <your-repo-url>
 cd stock_storm_view
 
-# 2. Create virtual environment
-python3 -m venv venv
+# Create virtual environment
+python3 -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 
-# 3. Activate virtual environment
-# On Linux/Mac:
-source venv/bin/activate
-# On Windows:
-# venv\Scripts\activate
-
-# 4. Install dependencies
+# Install dependencies
 pip install -r requirements.txt
-
-# 5. Run the app
-python app.py
-
-# 6. Open browser
-# Navigate to: http://localhost:8050
 ```
 
-### Common Issues
-
-| Issue | Solution |
-|-------|----------|
-| **Port 8050 already in use** | Change port: `PORT=8051 python app.py` |
-| **Module not found** | Ensure venv is activated and deps installed |
-| **Yahoo Finance timeout** | Increase `CACHE_TTL_SECONDS` to reduce API calls |
-| **Finviz blocked** | See Troubleshooting section below |
-
----
-
-## Heroku Deployment
-
-### Prerequisites
-- Heroku account (free tier works)
-- [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) installed
-
-### Deployment Steps
+### Running Locally
 
 ```bash
-# 1. Login to Heroku
+# Activate virtual environment
+source .venv/bin/activate
+
+# Run the app
+python3 app.py
+
+# Visit in browser
+http://localhost:8050
+```
+
+### Updating Stock Picks
+
+The Stock Magic page uses data from the Stockbee Momentum 50 Google Sheet. To update:
+
+```bash
+# Run the parser script
+python3 parse_momentum_sheet.py
+
+# This will:
+# 1. Fetch latest data from Google Sheets
+# 2. Filter to November 2025 onwards
+# 3. Keep picks at least 10 days old (for analysis)
+# 4. Update data/stock_picks.csv
+```
+
+## 📊 Stock Magic Usage
+
+### Understanding the Analysis
+
+**Pick Date**: Date when stock was added to momentum list  
+**N-Days Window**: Trading days before/after to analyze  
+**Before→Pick**: Performance leading up to pick  
+**Pick→After**: Performance after pick (follow-through)
+
+### Controls
+
+- **N-Days Window**: Select 1, 3, 5, 10, or 20 trading days
+- **Ticker Filter**: Filter to specific stocks
+- **Refresh**: Reload data from CSV
+
+### Charts
+
+1. **Event-Aligned Chart**
+   - All stocks normalized to 100 at pick date
+   - Shows ±N trading days around pick
+   - Compare momentum patterns
+
+2. **Before vs After Chart**
+   - Red bars: Performance before pick
+   - Blue bars: Performance after pick
+   - Evaluate timing effectiveness
+
+## 🎯 52 Week Highs Features
+
+### Data Coverage
+- **503 S&P 500 stocks** analyzed
+- Parallel processing (20 workers)
+- Sector caching (30-day expiry)
+- Page data caching (15-minute TTL)
+
+### Downloads
+- **JSON**: Structured data with metadata
+- **HTML**: Standalone report with charts
+
+### Transparency
+- See all 503 stocks analyzed
+- View stocks at highs by sector
+- Expandable stock lists
+
+## ⚙️ Configuration
+
+### Cache Settings
+
+Edit `services/cache.py`:
+```python
+DEFAULT_TTL = 900  # 15 minutes
+MAX_SIZE = 128     # Max cache entries
+```
+
+### Stock Picks Filter
+
+Edit `pages/stock_magic.py`:
+```python
+FILTER_START_DATE = datetime(2025, 11, 1)  # Start date for picks
+```
+
+### Sector Cache
+
+Edit `adapters/sector_highs_adapter.py`:
+```python
+SECTOR_CACHE_DAYS = 30  # Days before sector cache expires
+```
+
+## 🚀 Deployment (Heroku)
+
+### Prerequisites
+- Heroku account
+- Heroku CLI installed
+
+### Deploy
+
+```bash
+# Login to Heroku
 heroku login
 
-# 2. Create a new Heroku app
+# Create app
 heroku create your-app-name
-# Example: heroku create stock-storm-view-demo
 
-# 3. (Optional) Configure cache TTL
-heroku config:set CACHE_TTL_SECONDS=900
-
-# 4. Initialize git (if not already done)
-git init
-git add .
-git commit -m "Initial commit"
-
-# 5. Deploy to Heroku
+# Deploy
 git push heroku main
-# If your branch is 'master': git push heroku master
 
-# 6. Scale the web dyno
-heroku ps:scale web=1
-
-# 7. View logs (optional, useful for debugging)
-heroku logs --tail
-
-# 8. Open the app in browser
+# Open app
 heroku open
 ```
 
-### Post-Deployment
-
-- **Monitor logs**: `heroku logs --tail`
-- **Restart dyno**: `heroku restart`
-- **Check dyno status**: `heroku ps`
-
----
-
-## How Caching Works
-
-### Overview
-The app uses **in-memory TTL caching** (via `cachetools`) to reduce redundant API calls:
-- **Cache key**: `(source, ticker, period)` → e.g., `yahoo_SPY_1Y`, `finviz_QQQ`
-- **TTL**: Configurable via `CACHE_TTL_SECONDS` (default: 900s / 15 min)
-- **Max size**: 128 entries (configurable via `CACHE_MAX_SIZE`)
-
 ### Environment Variables
 
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `CACHE_TTL_SECONDS` | `900` | Cache entry lifetime (seconds) |
-| `CACHE_MAX_SIZE` | `128` | Maximum cached entries |
-| `PORT` | `8050` | Server port (Heroku sets this automatically) |
-| `DEBUG` | `False` | Enable Dash debug mode (local dev only) |
+No environment variables required - all data sources are public.
 
-### Setting Variables
+## 📝 Key Files
 
-**Local:**
+### `parse_momentum_sheet.py`
+Fetches and parses Stockbee Momentum 50 data from Google Sheets.
+
+**Usage:**
 ```bash
-export CACHE_TTL_SECONDS=1800
-python app.py
+python3 parse_momentum_sheet.py
 ```
 
-**Heroku:**
-```bash
-heroku config:set CACHE_TTL_SECONDS=1800
+**Output:** Updates `data/stock_picks.csv` with latest picks
+
+### `data/stock_picks.csv`
+Format:
+```csv
+pick_date,ticker,source,notes
+2025-12-04,SMX,momentum50,Stockbee Momentum 50
 ```
 
-### Important Notes
-- **Dyno restarts clear cache** (expected behavior on Heroku)
-- Cache is **per-dyno** (not shared across multiple dynos)
-- UI shows "CACHED" or "FRESH" badge for each data source
+### `data/stock_list/sp500.csv`
+Complete S&P 500 stock list with company info.
 
----
+## 🔧 Troubleshooting
 
-## Adding a New Data Source Adapter
+### "No data showing on Stock Magic"
+- Ensure picks are at least 10 days old (run `parse_momentum_sheet.py`)
+- Check `data/stock_picks.csv` has valid dates
+- Verify dates are not in the future
 
-Follow these steps to integrate a new data provider (e.g., Alpha Vantage, Polygon.io):
+### "Rate limited by Yahoo Finance"
+- Reduce number of picks in CSV (limit to 100)
+- Increase cache TTL
+- Wait a few minutes between refreshes
 
-### 1. Create Adapter File
-```bash
-touch adapters/new_source_adapter.py
-```
+### "52 Week Highs taking too long"
+- Check cache is working (look for "Cache HIT" in logs)
+- Sector cache should reduce API calls
+- First load takes ~1 minute, subsequent loads <5 seconds
 
-### 2. Implement Fetch Function
-```python
-# adapters/new_source_adapter.py
-from datetime import datetime
-import logging
+## 📊 Performance
 
-logger = logging.getLogger(__name__)
+- **52 Week Highs**: <1 minute first load, <5s cached
+- **Stock Magic**: ~10-30s depending on picks
+- **Dashboard**: <2s per ticker
 
-def fetch_data(ticker: str, **kwargs) -> dict:
-    """
-    Fetch data from new source.
-    
-    Returns:
-        dict with keys: 'data', 'timestamp', 'status', 'error'
-    """
-    try:
-        # Your API call here
-        result = your_api_call(ticker)
-        
-        return {
-            "data": result,
-            "timestamp": datetime.now().isoformat(),
-            "status": "success",
-            "error": None
-        }
-    except Exception as e:
-        logger.error(f"Fetch failed: {str(e)}")
-        return {
-            "data": None,
-            "timestamp": datetime.now().isoformat(),
-            "status": "error",
-            "error": str(e)
-        }
-```
+## 🎨 Customization
 
-### 3. Import in `app.py`
-```python
-from adapters.new_source_adapter import fetch_data as fetch_new_source
-```
+### Add New Page
 
-### 4. Add to Dashboard Callback
-```python
-# In update_dashboard callback
-new_source_key = f"newsource_{ticker}"
-new_result, new_cached = get_or_set(
-    new_source_key,
-    lambda: fetch_new_source(ticker)
-)
-```
-
-### 5. Create UI Component
-```python
-def _build_new_source_display(result: dict):
-    if result['status'] == 'error':
-        return dbc.Alert(result['error'], color="warning")
-    # Build your UI here
-    return html.Div([...])
-```
-
-### 6. Update Layout
-Add a new card/panel in `app.layout` and wire it to the callback output.
-
----
-
-## Troubleshooting
-
-### Finviz Blocked / HTML Changed
-
-**Symptoms:**
-- "Unable to parse Finviz data" warning
-- Empty Finviz panel
-
-**Solutions:**
-1. **Check if Finviz changed their HTML structure:**
-   - Inspect `adapters/finviz_adapter.py`
-   - Update CSS selectors in `_parse_metrics()` and `_parse_performance()`
-
-2. **Update User-Agent header:**
+1. Create `pages/your_page.py`
+2. Add `get_layout()` function
+3. Update `app.py`:
    ```python
-   # In finviz_adapter.py
-   HEADERS = {
-       'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ...'
-   }
+   from pages import your_page
+   
+   # Add to navigation
+   dbc.NavItem(dbc.NavLink("Your Page", href="/your-page"))
+   
+   # Add routing
+   if pathname == '/your-page':
+       return your_page.get_layout(), "Your Page Title"
    ```
 
-3. **Increase timeout/retries:**
-   ```python
-   TIMEOUT = 10
-   MAX_RETRIES = 3
-   ```
+### Modify Charts
 
-4. **Test locally:**
-   ```bash
-   python -c "from adapters.finviz_adapter import fetch_snapshot; print(fetch_snapshot('SPY'))"
-   ```
+Charts use Plotly. Edit in respective page files:
+```python
+fig = go.Figure()
+fig.add_trace(go.Scatter(...))
+fig.update_layout(...)
+```
 
-### Yahoo Finance Rate Limits
+## 📚 Dependencies
 
-**Symptoms:**
-- Frequent "Failed to fetch data" errors
-- Slow chart loading
+Key packages:
+- `dash` - Web framework
+- `dash-bootstrap-components` - UI components
+- `plotly` - Interactive charts
+- `pandas` - Data manipulation
+- `yfinance` - Yahoo Finance API
+- `beautifulsoup4` - Finviz scraping
+- `cachetools` - TTL caching
 
-**Solutions:**
-1. **Increase cache TTL:**
-   ```bash
-   heroku config:set CACHE_TTL_SECONDS=1800  # 30 min
-   ```
+## 🤝 Contributing
 
-2. **Reduce concurrent requests:**
-   - Avoid rapid ticker changes
-   - Use quick-select buttons instead of typing
+1. Fork the repository
+2. Create feature branch
+3. Make changes
+4. Test locally
+5. Submit pull request
 
-### Dyno Restarts / Cache Loss
+## 📄 License
 
-**Expected Behavior:**
-- Heroku restarts dynos ~daily (or on deploy)
-- In-memory cache is wiped on restart
-- First request after restart will be slower (cache miss)
+MIT License - feel free to use for personal or commercial projects.
 
-**Not a bug** - this is inherent to in-memory caching on ephemeral dynos.
+## 🔗 Links
 
-### App Not Loading on Heroku
+- **Stockbee Momentum 50**: [Google Sheet](https://docs.google.com/spreadsheets/d/1xjbe9SF0HsxwY_Uy3NC2tT92BqK0nhArUaYU16Q0p9M/edit?gid=648407346)
+- **Yahoo Finance**: [yfinance docs](https://pypi.org/project/yfinance/)
+- **Dash**: [plotly.com/dash](https://plotly.com/dash/)
 
-**Checklist:**
-1. **Check logs:** `heroku logs --tail`
-2. **Verify dyno is running:** `heroku ps`
-3. **Ensure `Procfile` is correct:**
-   ```
-   web: gunicorn app:server --preload --timeout 120
-   ```
-4. **Check `runtime.txt`:**
-   ```
-   python-3.11.7
-   ```
-5. **Verify dependencies installed:**
-   ```bash
-   heroku run pip list
-   ```
+## 💡 Tips
 
-### Local Development Issues
+1. **Cache Management**: Clear cache by restarting app
+2. **Data Updates**: Run `parse_momentum_sheet.py` weekly
+3. **Performance**: Keep picks under 100 for best performance
+4. **Monitoring**: Check `app.log` for errors
 
-| Issue | Fix |
-|-------|-----|
-| **Import errors** | Activate venv: `source venv/bin/activate` |
-| **Dash not updating** | Hard refresh browser (Ctrl+Shift+R) |
-| **Port conflict** | `PORT=8051 python app.py` |
-| **Slow startup** | Normal on first run (downloads data) |
+## 🎯 Roadmap
+
+- [ ] Add more momentum indicators
+- [ ] Export to Excel
+- [ ] Email alerts for new picks
+- [ ] Backtesting framework
+- [ ] Portfolio tracking
 
 ---
 
-## Performance Tips
-
-1. **Increase cache TTL** for less volatile tickers (e.g., indices)
-2. **Limit period to 1Y or less** for faster Yahoo Finance queries
-3. **Use quick-select buttons** to leverage cached data
-4. **Monitor Heroku metrics**: `heroku logs --tail | grep "Cache"`
-
----
-
-## Tech Stack
-
-- **Framework**: Dash 2.18 + Dash Bootstrap Components
-- **Data Sources**: yfinance, requests + BeautifulSoup4
-- **Caching**: cachetools (in-memory TTL)
-- **Deployment**: Gunicorn on Heroku Basic
-- **Python**: 3.11.7
-
----
-
-## License
-
-MIT License - feel free to modify and extend!
-
----
-
-## Support
-
-For issues or questions:
-1. Check logs: `heroku logs --tail` (Heroku) or terminal output (local)
-2. Review Troubleshooting section above
-3. Inspect adapter code for API-specific issues
-
-**Happy trading! 📊🚀**
+**Built with ❤️ for stock market analysis**

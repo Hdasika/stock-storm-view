@@ -1,0 +1,1933 @@
+no.,symbol,market_cap,industry,sector
+1,TSM,1.23T,Semiconductors,Technology
+2,BRK.A,1.07T,Insurance - Diversified,Financials
+3,BRK.B,1.07T,Insurance - Diversified,Financials
+4,LLY,917.33B,Drug Manufacturers - General,Healthcare
+5,JPM,865.82B,Banks - Diversified,Financials
+6,V,666.15B,Credit Services,Financials
+7,ORCL,546.21B,Software - Infrastructure,Technology
+8,MA,513.77B,Credit Services,Financials
+9,JNJ,509.13B,Drug Manufacturers - General,Healthcare
+10,XOM,501.23B,Oil & Gas Integrated,Energy
+11,BAC,402.73B,Banks - Diversified,Financials
+12,ABBV,392.75B,Drug Manufacturers - General,Healthcare
+13,HD,357.72B,Home Improvement Retail,Consumer Discretionary
+14,BABA,347.15B,Internet Retail,Consumer Discretionary
+15,PG,333.55B,Household & Personal Products,Consumer Staples
+16,GE,316.40B,Aerospace & Defense,Industrials
+17,UNH,308.44B,Healthcare Plans,Healthcare
+18,KO,302.98B,Beverages - Non-Alcoholic,Consumer Staples
+19,CVX,302.27B,Oil & Gas Integrated,Energy
+20,WFC,290.15B,Banks - Diversified,Financials
+21,IBM,287.97B,Information Technology Services,Technology
+22,SAP,286.50B,Software - Application,Technology
+23,MS,283.45B,Capital Markets,Financials
+24,CAT,282.46B,Farm & Heavy Construction Machinery,Industrials
+25,GS,279.92B,Capital Markets,Financials
+26,TM,273.67B,Auto Manufacturers,Consumer Discretionary
+27,AXP,262.81B,Credit Services,Financials
+28,NVS,256.01B,Drug Manufacturers - General,Healthcare
+29,HSBC,254.61B,Banks - Diversified,Financials
+30,MRK,247.63B,Drug Manufacturers - General,Healthcare
+31,CRM,246.45B,Software - Application,Technology
+32,RTX,238.36B,Aerospace & Defense,Industrials
+33,PM,238.21B,Tobacco,Consumer Staples
+34,RY,233.71B,Banks - Diversified,Financials
+35,MCD,225.62B,Restaurants,Consumer Discretionary
+36,NVO,223.42B,Drug Manufacturers - General,Healthcare
+37,ABT,217.64B,Medical Devices,Healthcare
+38,TMO,215.03B,Diagnostics & Research,Healthcare
+39,SHEL,205.96B,Oil & Gas Integrated,Energy
+40,C,200.06B,Banks - Diversified,Financials
+41,DIS,198.97B,Entertainment,Communication Services
+42,BX,185.29B,Asset Management,Financials
+43,GEV,182.57B,Specialty Industrial Machinery,Industrials
+44,MUFG,182.38B,Banks - Diversified,Financials
+45,NOW,179.26B,Software - Application,Technology
+46,UBER,177.94B,Software - Application,Technology
+47,BLK,177.56B,Asset Management,Financials
+48,T,174.01B,Telecom Services,Communication Services
+49,TJX,173.71B,Apparel Retail,Consumer Discretionary
+50,VZ,171.69B,Telecom Services,Communication Services
+51,HDB,170.79B,Banks - Regional,Financials
+52,SCHW,170.76B,Capital Markets,Financials
+53,NEE,170.21B,Utilities - Regulated Electric,Utilities
+54,SAN,169.01B,Banks - Diversified,Financials
+55,ACN,168.65B,Information Technology Services,Technology
+56,DHR,160.68B,Diagnostics & Research,Healthcare
+57,SONY,160.66B,Consumer Electronics,Technology
+58,APH,158.63B,Electronic Components,Technology
+59,ANET,157.60B,Computer Hardware,Technology
+60,BA,155.75B,Aerospace & Defense,Industrials
+61,TD,155.01B,Banks - Diversified,Financials
+62,BHP,153.73B,Other Industrial Metals & Mining,Materials
+63,SPGI,151.84B,Financial Data & Stock Exchanges,Financials
+64,COF,150.91B,Credit Services,Financials
+65,PFE,146.63B,Drug Manufacturers - General,Healthcare
+66,UL,144.13B,Household & Personal Products,Consumer Staples
+67,UNP,141.82B,Railroads,Industrials
+68,TTE,141.64B,Oil & Gas Integrated,Energy
+69,LOW,138.76B,Home Improvement Retail,Consumer Discretionary
+70,PGR,137.80B,Insurance - Property & Casualty,Financials
+71,BSX,136.87B,Medical Devices,Healthcare
+72,UBS,136.72B,Banks - Diversified,Financials
+73,SYK,135.12B,Medical Devices,Healthcare
+74,BBVA,131.40B,Banks - Diversified,Financials
+75,DE,131.26B,Farm & Heavy Construction Machinery,Industrials
+76,RIO,130.26B,Other Industrial Metals & Mining,Materials
+77,ETN,129.21B,Specialty Industrial Machinery,Industrials
+78,WELL,128.30B,REIT - Healthcare Facilities,Real Estate
+79,MDT,127.66B,Medical Devices,Healthcare
+80,SPOT,124.34B,Internet Content & Information,Communication Services
+81,BUD,124.09B,Beverages - Brewers,Consumer Staples
+82,PLD,123.90B,REIT - Industrial,Real Estate
+83,BTI,123.08B,Tobacco,Consumer Staples
+84,SMFG,122.98B,Banks - Diversified,Financials
+85,KKR,122.04B,Asset Management,Financials
+86,CB,121.23B,Insurance - Property & Casualty,Financials
+87,COP,118.47B,Oil & Gas Exploration & Production,Energy
+88,SCCO,117.51B,Copper,Materials
+89,PH,111.70B,Specialty Industrial Machinery,Industrials
+90,LMT,110.94B,Aerospace & Defense,Industrials
+91,HCA,110.19B,Medical Care Facilities,Healthcare
+92,IBN,107.81B,Banks - Regional,Financials
+93,NEM,107.12B,Gold,Materials
+94,BMY,106.82B,Drug Manufacturers - General,Healthcare
+95,BN,104.46B,Asset Management,Financials
+96,ENB,103.27B,Oil & Gas Midstream,Energy
+97,CVNA,100.92B,Auto & Truck Dealerships,Consumer Discretionary
+98,MCK,100.52B,Medical Distribution,Healthcare
+99,CVS,100.04B,Healthcare Plans,Healthcare
+100,NKE,99.96B,Footwear & Accessories,Consumer Discretionary
+101,MO,98.59B,Tobacco,Consumer Staples
+102,GSK,97.84B,Drug Manufacturers - General,Healthcare
+103,BMO,94.04B,Banks - Diversified,Financials
+104,ICE,93.33B,Financial Data & Stock Exchanges,Financials
+105,SOMN,93.30B,Utilities - Regulated Electric,Utilities
+106,SO,93.00B,Utilities - Regulated Electric,Utilities
+107,GD,91.14B,Aerospace & Defense,Industrials
+108,MMC,91.11B,Insurance Brokers,Financials
+109,MFG,91.07B,Banks - Regional,Financials
+110,BNS,90.06B,Banks - Diversified,Financials
+111,BP,89.80B,Oil & Gas Integrated,Energy
+112,MMM,89.59B,Conglomerates,Industrials
+113,DUK,89.47B,Utilities - Regulated Electric,Utilities
+114,BAM,87.89B,Asset Management,Financials
+115,TT,86.88B,Building Products & Equipment,Industrials
+116,WM,86.86B,Waste Management,Industrials
+117,MCO,86.46B,Financial Data & Stock Exchanges,Financials
+118,DELL,86.22B,Computer Hardware,Technology
+119,APO,86.13B,Asset Management,Financials
+120,CM,85.72B,Banks - Diversified,Financials
+121,UPS,85.28B,Integrated Freight & Logistics,Industrials
+122,AMT,84.94B,REIT - Specialty,Real Estate
+123,CRH,84.64B,Building Materials,Materials
+124,AEM,84.54B,Gold,Materials
+125,USB,83.08B,Banks - Regional,Financials
+126,PNC,82.59B,Banks - Regional,Financials
+127,NU,82.25B,Banks - Regional,Financials
+128,BCS,81.86B,Banks - Diversified,Financials
+129,BK,81.78B,Banks - Diversified,Financials
+130,NOC,81.05B,Aerospace & Defense,Industrials
+131,SHW,80.89B,Specialty Chemicals,Materials
+132,ING,80.28B,Banks - Diversified,Financials
+133,HWM,79.97B,Aerospace & Defense,Industrials
+134,ELV,79.86B,Healthcare Plans,Healthcare
+135,EMR,76.88B,Specialty Industrial Machinery,Industrials
+136,PBR,76.75B,Oil & Gas Integrated,Energy
+137,PBR.A,76.75B,Oil & Gas Integrated,Energy
+138,RCL,76.32B,Travel Services,Consumer Discretionary
+139,GM,76.10B,Auto Manufacturers,Consumer Discretionary
+140,GLW,76.04B,Electronic Components,Technology
+141,AON,75.93B,Insurance Brokers,Financials
+142,SNOW,74.80B,Software - Application,Technology
+143,ITW,74.79B,Specialty Industrial Machinery,Industrials
+144,ITUB,74.66B,Banks - Regional,Financials
+145,ECL,74.44B,Specialty Chemicals,Materials
+146,NGG,74.30B,Utilities - Regulated Electric,Utilities
+147,SE,74.16B,Internet Retail,Consumer Discretionary
+148,LYG,73.58B,Banks - Regional,Financials
+149,RELX,73.26B,Specialty Business Services,Industrials
+150,WMB,73.21B,Oil & Gas Midstream,Energy
+151,INFY,73.15B,Information Technology Services,Technology
+152,CI,73.03B,Healthcare Plans,Healthcare
+153,TDG,72.99B,Aerospace & Defense,Industrials
+154,B,72.80B,Gold,Materials
+155,DB,70.83B,Banks - Regional,Financials
+156,NET,70.79B,Software - Infrastructure,Technology
+157,CMI,70.54B,Specialty Industrial Machinery,Industrials
+158,JCI,70.08B,Building Products & Equipment,Industrials
+159,EPD,69.31B,Oil & Gas Midstream,Energy
+160,CNQ,68.97B,Oil & Gas Exploration & Production,Energy
+161,SPG,68.66B,REIT - Retail,Real Estate
+162,TEL,68.20B,Electronic Components,Technology
+163,FCX,68.15B,Copper,Materials
+164,CP,67.70B,Railroads,Industrials
+165,FDX,67.06B,Integrated Freight & Logistics,Industrials
+166,COR,67.02B,Medical Distribution,Healthcare
+167,NSC,66.68B,Railroads,Industrials
+168,RSG,66.05B,Waste Management,Industrials
+169,AJG,65.78B,Insurance Brokers,Financials
+170,RACE,65.52B,Auto Manufacturers,Consumer Discretionary
+171,PWR,65.42B,Engineering & Construction,Industrials
+172,NWG,65.40B,Banks - Regional,Financials
+173,HLT,65.25B,Lodging,Consumer Discretionary
+174,AMX,64.44B,Telecom Services,Communication Services
+175,TFC,63.44B,Banks - Regional,Financials
+176,TRV,63.38B,Insurance - Property & Casualty,Financials
+177,CL,63.07B,Household & Personal Products,Consumer Staples
+178,RBLX,62.16B,Electronic Gaming & Multimedia,Communication Services
+179,VRT,61.80B,Electrical Equipment & Parts,Industrials
+180,MSI,60.66B,Communication Equipment,Technology
+181,CNI,60.26B,Railroads,Industrials
+182,MFC,60.02B,Insurance - Life,Financials
+183,KMI,59.43B,Oil & Gas Midstream,Energy
+184,EOG,58.68B,Oil & Gas Exploration & Production,Energy
+185,SLB,58.61B,Oil & Gas Equipment & Services,Energy
+186,SRE,57.90B,Utilities - Diversified,Utilities
+187,VST,57.73B,Utilities - Independent Power Producers,Utilities
+188,AFL,57.61B,Insurance - Life,Financials
+189,EQNR,57.47B,Oil & Gas Integrated,Energy
+190,BDX,57.43B,Medical Instruments & Supplies,Healthcare
+191,AZO,57.14B,Auto Parts,Consumer Discretionary
+192,PSX,57.06B,Oil & Gas Refining & Marketing,Energy
+193,ET,56.94B,Oil & Gas Midstream,Energy
+194,ARES,56.90B,Asset Management,Financials
+195,VALE,56.84B,Other Industrial Metals & Mining,Materials
+196,E,56.74B,Oil & Gas Integrated,Energy
+197,MPC,55.75B,Oil & Gas Refining & Marketing,Energy
+198,MPLX,55.65B,Oil & Gas Midstream,Energy
+199,F,54.77B,Auto Manufacturers,Consumer Discretionary
+200,TRP,54.29B,Oil & Gas Midstream,Energy
+201,ALL,54.20B,Insurance - Property & Casualty,Financials
+202,MET,54.08B,Insurance - Life,Financials
+203,DLR,53.82B,REIT - Specialty,Real Estate
+204,APD,53.71B,Specialty Chemicals,Materials
+205,LHX,53.69B,Aerospace & Defense,Industrials
+206,SU,53.38B,Oil & Gas Integrated,Energy
+207,RKT,53.25B,Mortgage Finance,Financials
+208,WPM,53.21B,Gold,Materials
+209,O,53.16B,REIT - Retail,Real Estate
+210,ZTS,52.33B,Drug Manufacturers - Specialty & Generic,Healthcare
+211,URI,52.25B,Rental & Leasing Services,Industrials
+212,VLO,51.49B,Oil & Gas Refining & Marketing,Energy
+213,D,50.44B,Utilities - Regulated Electric,Utilities
+214,DEO,49.48B,Beverages - Wineries & Distilleries,Consumer Staples
+215,GWW,48.80B,Industrial Distribution,Industrials
+216,EW,48.47B,Medical Devices,Healthcare
+217,PSA,48.33B,REIT - Industrial,Real Estate
+218,CMG,47.92B,Restaurants,Consumer Discretionary
+219,CAH,46.99B,Medical Distribution,Healthcare
+220,CBRE,46.75B,Real Estate Services,Real Estate
+221,CPNG,46.65B,Internet Retail,Consumer Discretionary
+222,AME,46.37B,Specialty Industrial Machinery,Industrials
+223,OKE,46.25B,Oil & Gas Midstream,Energy
+224,AMP,45.94B,Asset Management,Financials
+225,DHI,45.70B,Residential Construction,Consumer Discretionary
+226,DAL,45.63B,Airlines,Industrials
+227,AIG,45.59B,Insurance - Diversified,Financials
+228,ROK,45.51B,Specialty Industrial Machinery,Industrials
+229,TAK,45.25B,Drug Manufacturers - Specialty & Generic,Healthcare
+230,CARR,44.65B,Building Products & Equipment,Industrials
+231,CTVA,44.60B,Agricultural Inputs,Materials
+232,WCN,44.13B,Waste Management,Industrials
+233,TGT,43.97B,Discount Stores,Consumer Staples
+234,FERG,43.87B,Industrial Distribution,Industrials
+235,LVS,43.68B,Resorts & Casinos,Consumer Discretionary
+236,FICO,43.52B,Software - Application,Technology
+237,HEI,43.41B,Aerospace & Defense,Industrials
+238,HLN,42.65B,Drug Manufacturers - Specialty & Generic,Healthcare
+239,RDDT,42.63B,Internet Content & Information,Communication Services
+240,YUM,41.90B,Restaurants,Consumer Discretionary
+241,AU,41.86B,Gold,Materials
+242,CCJ,41.65B,Uranium,Energy
+243,ETR,41.62B,Utilities - Regulated Electric,Utilities
+244,FNV,41.27B,Gold,Materials
+245,MSCI,41.24B,Financial Data & Stock Exchanges,Financials
+246,LNG,40.89B,Oil & Gas Midstream,Energy
+247,PRU,40.84B,Insurance - Life,Financials
+248,TKO,40.50B,Entertainment,Communication Services
+249,OXY,40.48B,Oil & Gas Exploration & Production,Energy
+250,CLS,40.44B,Electronic Components,Technology
+251,KR,40.42B,Grocery Stores,Consumer Staples
+252,GRMN,40.21B,Scientific & Technical Instruments,Technology
+253,GFI,40.21B,Gold,Materials
+254,HMC,39.98B,Auto Manufacturers,Consumer Discretionary
+255,ABEV,39.74B,Beverages - Brewers,Consumer Staples
+256,CCI,39.68B,REIT - Specialty,Real Estate
+257,XYZ,39.56B,Software - Infrastructure,Technology
+258,A,39.48B,Diagnostics & Research,Healthcare
+259,PEG,39.41B,Utilities - Regulated Electric,Utilities
+260,TRGP,39.20B,Oil & Gas Midstream,Energy
+261,VMC,39.12B,Building Materials,Materials
+262,FLUT,39.10B,Gambling,Consumer Discretionary
+263,ALC,38.58B,Medical Instruments & Supplies,Healthcare
+264,HEI.A,38.00B,Aerospace & Defense,Industrials
+265,MLM,37.89B,Building Materials,Materials
+266,NUE,37.82B,Steel,Materials
+267,HIG,37.70B,Insurance - Property & Casualty,Financials
+268,IQV,37.62B,Diagnostics & Research,Healthcare
+269,EL,37.52B,Household & Personal Products,Consumer Staples
+270,PUK,37.05B,Insurance - Life,Financials
+271,VTR,36.81B,REIT - Healthcare Facilities,Real Estate
+272,HSY,36.70B,Confectioners,Consumer Staples
+273,VEEV,36.67B,Health Information Services,Healthcare
+274,WAB,36.67B,Railroads,Industrials
+275,RMD,36.57B,Medical Instruments & Supplies,Healthcare
+276,CCL,36.51B,Travel Services,Consumer Discretionary
+277,CUK,36.19B,Travel Services,Consumer Discretionary
+278,KEYS,35.86B,Scientific & Technical Instruments,Technology
+279,STT,35.60B,Asset Management,Financials
+280,SYY,35.58B,Food Distribution,Consumer Staples
+281,NOK,35.54B,Communication Equipment,Technology
+282,ED,35.23B,Utilities - Regulated Electric,Utilities
+283,FIS,34.80B,Information Technology Services,Technology
+284,EQT,34.73B,Oil & Gas Exploration & Production,Energy
+285,MT,34.55B,Steel,Materials
+286,KGC,34.45B,Gold,Materials
+287,OTIS,34.33B,Specialty Industrial Machinery,Industrials
+288,TEVA,34.14B,Drug Manufacturers - Specialty & Generic,Healthcare
+289,ASX,34.05B,Semiconductors,Technology
+290,STLA,34.02B,Auto Manufacturers,Consumer Discretionary
+291,UI,33.91B,Communication Equipment,Technology
+292,FIX,33.72B,Engineering & Construction,Industrials
+293,WEC,33.66B,Utilities - Regulated Electric,Utilities
+294,BBD,33.62B,Banks - Regional,Financials
+295,BBDO,33.62B,Banks - Regional,Financials
+296,XYL,33.44B,Specialty Industrial Machinery,Industrials
+297,PCG,33.38B,Utilities - Regulated Electric,Utilities
+298,CVE,33.34B,Oil & Gas Integrated,Energy
+299,KVUE,33.29B,Household & Personal Products,Consumer Staples
+300,LYV,33.28B,Entertainment,Communication Services
+301,SLF,33.24B,Insurance - Diversified,Financials
+302,FMX,32.51B,Beverages - Brewers,Consumer Staples
+303,CHT,32.32B,Telecom Services,Communication Services
+304,IR,32.31B,Specialty Industrial Machinery,Industrials
+305,HUM,32.27B,Healthcare Plans,Healthcare
+306,QSR,32.14B,Restaurants,Consumer Discretionary
+307,RJF,32.08B,Asset Management,Financials
+308,IX,31.83B,Financial Conglomerates,Financials
+309,HPE,31.53B,Communication Equipment,Technology
+310,WDS,31.22B,Oil & Gas Exploration & Production,Energy
+311,MTB,31.19B,Banks - Regional,Financials
+312,KB,30.97B,Banks - Regional,Financials
+313,NRG,30.96B,Utilities - Independent Power Producers,Utilities
+314,CIEN,30.91B,Communication Equipment,Technology
+315,VICI,30.64B,REIT - Diversified,Real Estate
+316,VIK,30.58B,Travel Services,Consumer Discretionary
+317,WIT,30.25B,Information Technology Services,Technology
+318,SYF,30.17B,Credit Services,Financials
+319,EXR,29.75B,REIT - Industrial,Real Estate
+320,NTR,29.46B,Agricultural Inputs,Materials
+321,LEN,29.31B,Residential Construction,Consumer Discretionary
+322,LEN.B,29.23B,Residential Construction,Consumer Discretionary
+323,DG,29.21B,Discount Stores,Consumer Staples
+324,TME,28.83B,Internet Content & Information,Communication Services
+325,ROL,28.74B,Personal Services,Consumer Discretionary
+326,ADM,28.59B,Farm Products,Consumer Staples
+327,MTD,28.44B,Diagnostics & Research,Healthcare
+328,COHR,28.05B,Scientific & Technical Instruments,Technology
+329,BRO,27.80B,Insurance Brokers,Financials
+330,EME,27.69B,Engineering & Construction,Industrials
+331,DOV,27.45B,Specialty Industrial Machinery,Industrials
+332,ATO,27.30B,Utilities - Regulated Gas,Utilities
+333,MKL,27.27B,Insurance - Property & Casualty,Financials
+334,DTE,27.01B,Utilities - Regulated Electric,Utilities
+335,BR,26.83B,Information Technology Services,Technology
+336,EFX,26.79B,Consulting Services,Industrials
+337,WRB,26.42B,Insurance - Property & Casualty,Financials
+338,AXIA,26.32B,Utilities - Renewable,Utilities
+339,AEE,26.29B,Utilities - Regulated Electric,Utilities
+340,STZ,25.71B,Beverages - Brewers,Consumer Staples
+341,CQP,25.64B,Oil & Gas Midstream,Energy
+342,AWK,25.58B,Utilities - Regulated Water,Utilities
+343,ES,25.56B,Utilities - Regulated Electric,Utilities
+344,FE,25.53B,Utilities - Regulated Electric,Utilities
+345,PHG,25.38B,Medical Devices,Healthcare
+346,SHG,25.33B,Banks - Regional,Financials
+347,OMC,25.31B,Advertising Agencies,Communication Services
+348,TPR,25.23B,Luxury Goods,Consumer Discretionary
+349,FTS,25.21B,Utilities - Regulated Electric,Utilities
+350,PPL,25.12B,Utilities - Regulated Electric,Utilities
+351,AVB,24.92B,REIT - Residential,Real Estate
+352,CFG,24.91B,Banks - Regional,Financials
+353,GIS,24.78B,Packaged Foods,Consumer Staples
+354,STE,24.64B,Medical Devices,Healthcare
+355,NMR,24.64B,Capital Markets,Financials
+356,CNP,24.63B,Utilities - Regulated Electric,Utilities
+357,IRM,24.59B,REIT - Specialty,Real Estate
+358,PHM,24.58B,Residential Construction,Consumer Discretionary
+359,VLTO,24.42B,Pollution & Treatment Controls,Industrials
+360,TEF,24.33B,Telecom Services,Communication Services
+361,LDOS,24.28B,Information Technology Services,Technology
+362,TDY,24.25B,Scientific & Technical Instruments,Technology
+363,OWL,24.23B,Asset Management,Financials
+364,RF,24.16B,Banks - Regional,Financials
+365,HAL,23.98B,Oil & Gas Equipment & Services,Energy
+366,HUBB,23.98B,Electrical Equipment & Parts,Industrials
+367,IOT,23.81B,Software - Infrastructure,Technology
+368,PSTG,23.80B,Computer Hardware,Technology
+369,EQR,23.78B,REIT - Residential,Real Estate
+370,JBL,23.68B,Electronic Components,Technology
+371,DVN,23.58B,Oil & Gas Exploration & Production,Energy
+372,AER,23.27B,Rental & Leasing Services,Industrials
+373,PPG,23.16B,Specialty Chemicals,Materials
+374,STM,22.98B,Semiconductors,Technology
+375,WAT,22.82B,Diagnostics & Research,Healthcare
+376,HPQ,22.75B,Computer Hardware,Technology
+377,PBA,22.74B,Oil & Gas Midstream,Energy
+378,BE,22.74B,Electrical Equipment & Parts,Industrials
+379,RL,22.60B,Apparel Manufacturing,Consumer Discretionary
+380,BAP,22.50B,Banks - Regional,Financials
+381,KEY,22.50B,Banks - Regional,Financials
+382,EIX,22.46B,Utilities - Regulated Electric,Utilities
+383,WSM,22.17B,Specialty Retail,Consumer Discretionary
+384,BSBR,22.09B,Banks - Regional,Financials
+385,CPAY,22.08B,Software - Infrastructure,Technology
+386,TECK,21.97B,Other Industrial Metals & Mining,Materials
+387,BCE,21.82B,Telecom Services,Communication Services
+388,LH,21.82B,Diagnostics & Research,Healthcare
+389,KEP,21.71B,Utilities - Regulated Electric,Utilities
+390,L,21.54B,Insurance - Property & Casualty,Financials
+391,LUV,21.35B,Airlines,Industrials
+392,DRI,21.30B,Restaurants,Consumer Discretionary
+393,NVR,21.28B,Residential Construction,Consumer Discretionary
+394,PAAS,21.24B,Gold,Materials
+395,CMS,21.22B,Utilities - Regulated Electric,Utilities
+396,TSN,21.18B,Farm Products,Consumer Staples
+397,AS,21.17B,Leisure,Consumer Discretionary
+398,TLK,21.11B,Telecom Services,Communication Services
+399,TOST,20.93B,Software - Infrastructure,Technology
+400,TS,20.76B,Oil & Gas Equipment & Services,Energy
+401,IHG,20.56B,Lodging,Consumer Discretionary
+402,IP,20.33B,Packaging & Containers,Consumer Discretionary
+403,EXPD,20.33B,Integrated Freight & Logistics,Industrials
+404,CHD,20.32B,Household & Personal Products,Consumer Staples
+405,DGX,20.22B,Diagnostics & Research,Healthcare
+406,CW,20.19B,Aerospace & Defense,Industrials
+407,BEKE,20.16B,Real Estate Services,Real Estate
+408,CTRA,20.14B,Oil & Gas Exploration & Production,Energy
+409,TWLO,20.14B,Software - Infrastructure,Technology
+410,EC,20.09B,Oil & Gas Integrated,Energy
+411,CNC,20.08B,Healthcare Plans,Healthcare
+412,U,19.82B,Software - Application,Technology
+413,TU,19.77B,Telecom Services,Communication Services
+414,CRCL,19.76B,Capital Markets,Financials
+415,NI,19.74B,Utilities - Regulated Gas,Utilities
+416,VIV,19.73B,Telecom Services,Communication Services
+417,HUBS,19.70B,Software - Application,Technology
+418,SGI,19.67B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+419,BCH,19.60B,Banks - Regional,Financials
+420,TYL,19.59B,Software - Application,Technology
+421,RCI,19.59B,Telecom Services,Communication Services
+422,GIB,19.57B,Information Technology Services,Technology
+423,UMC,19.56B,Semiconductors,Technology
+424,KOF,19.56B,Beverages - Non-Alcoholic,Consumer Staples
+425,GPN,19.43B,Specialty Business Services,Industrials
+426,TPL,19.42B,Oil & Gas Exploration & Production,Energy
+427,SW,19.36B,Packaging & Containers,Consumer Discretionary
+428,DKS,19.27B,Specialty Retail,Consumer Discretionary
+429,RBA,19.26B,Specialty Business Services,Industrials
+430,WST,19.15B,Medical Instruments & Supplies,Healthcare
+431,AMCR,19.06B,Packaging & Containers,Consumer Discretionary
+432,SQM,18.73B,Specialty Chemicals,Materials
+433,FTI,18.65B,Oil & Gas Equipment & Services,Energy
+434,GPC,18.39B,Auto Parts,Consumer Discretionary
+435,PKG,18.30B,Packaging & Containers,Consumer Discretionary
+436,BEP,18.24B,Utilities - Renewable,Utilities
+437,SNA,18.20B,Tools & Accessories,Industrials
+438,IONQ,18.19B,Computer Hardware,Technology
+439,ZBH,18.17B,Medical Devices,Healthcare
+440,XPEV,18.16B,Auto Manufacturers,Consumer Discretionary
+441,FIG,17.99B,Software - Application,Technology
+442,MKC,17.95B,Packaged Foods,Consumer Staples
+443,LII,17.81B,Building Products & Equipment,Industrials
+444,BG,17.81B,Farm Products,Consumer Staples
+445,MKC.V,17.70B,Packaged Foods,Consumer Staples
+446,PINS,17.64B,Internet Content & Information,Communication Services
+447,XPO,17.59B,Trucking,Industrials
+448,FTV,17.42B,Scientific & Technical Instruments,Technology
+449,THC,17.40B,Medical Care Facilities,Healthcare
+450,GWRE,17.39B,Software - Application,Technology
+451,PNR,17.36B,Specialty Industrial Machinery,Industrials
+452,YUMC,17.30B,Restaurants,Consumer Discretionary
+453,ESS,17.24B,REIT - Residential,Real Estate
+454,MTZ,17.17B,Engineering & Construction,Industrials
+455,DD,17.14B,Specialty Chemicals,Materials
+456,DOW,17.06B,Chemicals,Materials
+457,USFD,17.04B,Food Distribution,Consumer Staples
+458,APTV,17.03B,Auto Parts,Consumer Discretionary
+459,SBS,17.00B,Utilities - Regulated Water,Utilities
+460,FN,16.97B,Electronic Components,Technology
+461,ZTO,16.96B,Integrated Freight & Logistics,Industrials
+462,GDDY,16.94B,Software - Infrastructure,Technology
+463,WY,16.86B,REIT - Specialty,Real Estate
+464,IT,16.82B,Information Technology Services,Technology
+465,Q,16.52B,Semiconductor Equipment & Materials,Technology
+466,APG,16.49B,Engineering & Construction,Industrials
+467,NVT,16.49B,Electrical Equipment & Parts,Industrials
+468,BURL,16.47B,Apparel Retail,Consumer Discretionary
+469,CIB,16.46B,Banks - Regional,Financials
+470,RBRK,16.41B,Software - Infrastructure,Technology
+471,CRBG,16.37B,Asset Management,Financials
+472,TRU,16.37B,Financial Data & Stock Exchanges,Financials
+473,ONON,16.34B,Footwear & Accessories,Consumer Discretionary
+474,PKX,16.27B,Steel,Materials
+475,BIP,16.22B,Utilities - Diversified,Utilities
+476,IFF,16.19B,Specialty Chemicals,Materials
+477,INVH,16.19B,REIT - Residential,Real Estate
+478,CRS,16.14B,Metal Fabrication,Industrials
+479,CX,16.13B,Building Materials,Materials
+480,AGI,16.13B,Gold,Materials
+481,J,16.12B,Engineering & Construction,Industrials
+482,BWXT,16.09B,Aerospace & Defense,Industrials
+483,WES,16.06B,Oil & Gas Midstream,Energy
+484,GFL,15.98B,Waste Management,Industrials
+485,LTM,15.94B,Airlines,Industrials
+486,SN,15.87B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+487,MAA,15.82B,REIT - Residential,Real Estate
+488,JBS,15.81B,Packaged Foods,Consumer Staples
+489,JLL,15.65B,Real Estate Services,Real Estate
+490,ALB,15.60B,Specialty Chemicals,Materials
+491,ULS,15.60B,Specialty Business Services,Industrials
+492,FNF,15.55B,Insurance - Specialty,Financials
+493,BBY,15.45B,Specialty Retail,Consumer Discretionary
+494,SUI,15.41B,REIT - Residential,Real Estate
+495,H,15.38B,Lodging,Consumer Discretionary
+496,TXT,15.35B,Aerospace & Defense,Industrials
+497,VG,15.28B,Oil & Gas Midstream,Energy
+498,ITT,15.19B,Specialty Industrial Machinery,Industrials
+499,NLY,15.17B,REIT - Mortgage,Real Estate
+500,RS,15.16B,Steel,Materials
+501,ATI,14.88B,Metal Fabrication,Industrials
+502,DECK,14.85B,Footwear & Accessories,Consumer Discretionary
+503,BSAC,14.63B,Banks - Regional,Financials
+504,PFGC,14.59B,Food Distribution,Consumer Staples
+505,RTO,14.59B,Specialty Business Services,Industrials
+506,MGA,14.58B,Auto Parts,Consumer Discretionary
+507,YPF,14.56B,Oil & Gas Integrated,Energy
+508,RBC,14.42B,Tools & Accessories,Industrials
+509,QXO,14.42B,Industrial Distribution,Industrials
+510,RYAN,14.40B,Insurance - Specialty,Financials
+511,LYB,14.33B,Specialty Chemicals,Materials
+512,SOLV,14.33B,Medical Instruments & Supplies,Healthcare
+513,BF.B,14.31B,Beverages - Wineries & Distilleries,Consumer Staples
+514,BF.A,14.30B,Beverages - Wineries & Distilleries,Consumer Staples
+515,EMA,14.23B,Utilities - Regulated Electric,Utilities
+516,WPC,14.17B,REIT - Diversified,Real Estate
+517,AVY,14.13B,Packaging & Containers,Consumer Discretionary
+518,BNT,14.10B,Insurance - Diversified,Financials
+519,OKLO,14.04B,Utilities - Independent Power Producers,Utilities
+520,DT,13.97B,Software - Application,Technology
+521,ALLY,13.88B,Credit Services,Financials
+522,GGG,13.86B,Specialty Industrial Machinery,Industrials
+523,EQH,13.83B,Asset Management,Financials
+524,NIO,13.82B,Auto Manufacturers,Consumer Discretionary
+525,UHS,13.82B,Medical Care Facilities,Healthcare
+526,ALLE,13.80B,Security & Protection Services,Industrials
+527,CHWY,13.78B,Internet Retail,Consumer Discretionary
+528,JOBY,13.78B,Airports & Air Services,Industrials
+529,SNN,13.76B,Medical Devices,Healthcare
+530,CSL,13.75B,Building Products & Equipment,Industrials
+531,EG,13.75B,Insurance - Reinsurance,Financials
+532,RPM,13.70B,Specialty Chemicals,Materials
+533,WF,13.68B,Banks - Regional,Financials
+534,KIM,13.66B,REIT - Retail,Real Estate
+535,BALL,13.60B,Packaging & Containers,Consumer Discretionary
+536,WSO.B,13.58B,Industrial Distribution,Industrials
+537,WSO,13.45B,Industrial Distribution,Industrials
+538,OHI,13.43B,REIT - Healthcare Facilities,Real Estate
+539,IEX,13.42B,Specialty Industrial Machinery,Industrials
+540,FMS,13.37B,Medical Care Facilities,Healthcare
+541,RGA,13.32B,Insurance - Reinsurance,Financials
+542,EVR,13.27B,Capital Markets,Financials
+543,HRL,13.26B,Packaged Foods,Consumer Staples
+544,MAS,13.25B,Building Products & Equipment,Industrials
+545,SF,13.19B,Capital Markets,Financials
+546,TOL,13.17B,Residential Construction,Consumer Discretionary
+547,BEPC,13.10B,Utilities - Renewable,Utilities
+548,PAC,13.08B,Airports & Air Services,Industrials
+549,AMH,13.08B,REIT - Residential,Real Estate
+550,ACM,12.97B,Engineering & Construction,Industrials
+551,CLH,12.91B,Waste Management,Industrials
+552,UDR,12.88B,REIT - Residential,Real Estate
+553,HII,12.85B,Aerospace & Defense,Industrials
+554,UNM,12.81B,Insurance - Life,Financials
+555,SNAP,12.77B,Internet Content & Information,Communication Services
+556,W,12.75B,Internet Retail,Consumer Discretionary
+557,JEF,12.75B,Capital Markets,Financials
+558,WCC,12.72B,Industrial Distribution,Industrials
+559,CLX,12.67B,Household & Personal Products,Consumer Staples
+560,CACI,12.66B,Information Technology Services,Technology
+561,BXP,12.66B,REIT - Office,Real Estate
+562,CNA,12.64B,Insurance - Property & Casualty,Financials
+563,SNX,12.60B,Electronics & Computer Distribution,Technology
+564,MLI,12.57B,Metal Fabrication,Industrials
+565,HLI,12.56B,Capital Markets,Financials
+566,HMY,12.55B,Gold,Materials
+567,HL,12.53B,Other Precious Metals & Mining,Materials
+568,RNR,12.51B,Insurance - Reinsurance,Financials
+569,ELS,12.41B,REIT - Residential,Real Estate
+570,CF,12.33B,Agricultural Inputs,Materials
+571,PEN,12.29B,Medical Devices,Healthcare
+572,YMM,12.28B,Software - Application,Technology
+573,CNH,12.28B,Farm & Heavy Construction Machinery,Industrials
+574,DTM,12.26B,Oil & Gas Midstream,Energy
+575,BLD,12.25B,Engineering & Construction,Industrials
+576,BEN,12.24B,Asset Management,Financials
+577,PR,12.23B,Oil & Gas Exploration & Production,Energy
+578,BJ,12.20B,Discount Stores,Consumer Staples
+579,AA,12.00B,Aluminum,Materials
+580,BLDR,11.95B,Building Products & Equipment,Industrials
+581,DOC,11.77B,REIT - Healthcare Facilities,Real Estate
+582,RDY,11.76B,Drug Manufacturers - Specialty & Generic,Healthcare
+583,JHX,11.71B,Building Materials,Materials
+584,KLAR,11.69B,Software - Infrastructure,Technology
+585,IVZ,11.69B,Asset Management,Financials
+586,SWK,11.69B,Tools & Accessories,Industrials
+587,FHN,11.65B,Banks - Regional,Financials
+588,AEG,11.65B,Insurance - Diversified,Financials
+589,WMS,11.60B,Building Products & Equipment,Industrials
+590,PCOR,11.60B,Software - Application,Technology
+591,GMED,11.59B,Medical Devices,Healthcare
+592,EPAM,11.57B,Information Technology Services,Technology
+593,AIZ,11.51B,Insurance - Property & Casualty,Financials
+594,RVTY,11.43B,Diagnostics & Research,Healthcare
+595,AFG,11.43B,Insurance - Property & Casualty,Financials
+596,CMA,11.40B,Banks - Regional,Financials
+597,EMBJ,11.40B,Aerospace & Defense,Industrials
+598,SUZ,11.31B,Paper & Paper Products,Materials
+599,BAH,11.26B,Consulting Services,Industrials
+600,CPT,11.23B,REIT - Residential,Real Estate
+601,CCK,11.12B,Packaging & Containers,Consumer Discretionary
+602,SCI,11.10B,Personal Services,Consumer Discretionary
+603,CDE,11.08B,Gold,Materials
+604,DAY,11.08B,Software - Application,Technology
+605,GL,11.08B,Insurance - Life,Financials
+606,AYI,11.06B,Electrical Equipment & Parts,Industrials
+607,SPXC,11.05B,Building Products & Equipment,Industrials
+608,ORI,11.01B,Insurance - Property & Casualty,Financials
+609,NYT,11.01B,Publishing,Communication Services
+610,CR,11.00B,Specialty Industrial Machinery,Industrials
+611,PAG,10.98B,Auto & Truck Dealerships,Consumer Discretionary
+612,CNM,10.94B,Industrial Distribution,Industrials
+613,AR,10.94B,Oil & Gas Exploration & Production,Energy
+614,FDS,10.93B,Financial Data & Stock Exchanges,Financials
+615,BROS,10.87B,Restaurants,Consumer Discretionary
+616,STN,10.86B,Engineering & Construction,Industrials
+617,SJM,10.82B,Packaged Foods,Consumer Staples
+618,WTRG,10.74B,Utilities - Regulated Water,Utilities
+619,EHC,10.74B,Medical Care Facilities,Healthcare
+620,DDS,10.74B,Department Stores,Consumer Discretionary
+621,DCI,10.63B,Specialty Industrial Machinery,Industrials
+622,ELAN,10.60B,Drug Manufacturers - Specialty & Generic,Healthcare
+623,UHAL,10.52B,Rental & Leasing Services,Industrials
+624,PNW,10.45B,Utilities - Regulated Electric,Utilities
+625,TIMB,10.42B,Telecom Services,Communication Services
+626,WBS,10.28B,Banks - Regional,Financials
+627,OVV,10.27B,Oil & Gas Exploration & Production,Energy
+628,MGM,10.24B,Resorts & Casinos,Consumer Discretionary
+629,SUN,10.19B,Oil & Gas Refining & Marketing,Energy
+630,MP,10.15B,Other Industrial Metals & Mining,Materials
+631,DY,10.10B,Engineering & Construction,Industrials
+632,RRX,9.97B,Specialty Industrial Machinery,Industrials
+633,UHAL.B,9.97B,Rental & Leasing Services,Industrials
+634,REXR,9.92B,REIT - Industrial,Real Estate
+635,ARMK,9.89B,Specialty Business Services,Industrials
+636,VIPS,9.88B,Internet Retail,Consumer Discretionary
+637,AIT,9.85B,Industrial Distribution,Industrials
+638,AES,9.83B,Utilities - Diversified,Utilities
+639,BAX,9.79B,Medical Instruments & Supplies,Healthcare
+640,GAP,9.78B,Apparel Retail,Consumer Discretionary
+641,QGEN,9.75B,Diagnostics & Research,Healthcare
+642,EGP,9.69B,REIT - Industrial,Real Estate
+643,SSB,9.65B,Banks - Regional,Financials
+644,ASR,9.63B,Airports & Air Services,Industrials
+645,MICC,9.60B,Packaged Foods,Consumer Staples
+646,AOS,9.57B,Specialty Industrial Machinery,Industrials
+647,ACI,9.55B,Grocery Stores,Consumer Staples
+648,BWA,9.55B,Auto Parts,Consumer Discretionary
+649,OC,9.55B,Building Products & Equipment,Industrials
+650,NCLH,9.51B,Travel Services,Consumer Discretionary
+651,WLK,9.51B,Specialty Chemicals,Materials
+652,GME,9.49B,Specialty Retail,Consumer Discretionary
+653,WAL,9.49B,Banks - Regional,Financials
+654,CRL,9.48B,Diagnostics & Research,Healthcare
+655,GNRC,9.47B,Specialty Industrial Machinery,Industrials
+656,TAP,9.41B,Beverages - Brewers,Consumer Staples
+657,PATH,9.33B,Software - Infrastructure,Technology
+658,SARO,9.32B,Aerospace & Defense,Industrials
+659,TAP.A,9.31B,Beverages - Brewers,Consumer Staples
+660,WTS,9.30B,Specialty Industrial Machinery,Industrials
+661,QBTS,9.28B,Computer Hardware,Technology
+662,GTLS,9.25B,Specialty Industrial Machinery,Industrials
+663,ALV,9.20B,Auto Parts,Consumer Discretionary
+664,KRMN,9.20B,Aerospace & Defense,Industrials
+665,IAG,9.16B,Gold,Materials
+666,PAYC,9.12B,Software - Application,Technology
+667,FLS,9.11B,Specialty Industrial Machinery,Industrials
+668,SBSW,9.10B,Other Precious Metals & Mining,Materials
+669,CAE,9.09B,Aerospace & Defense,Industrials
+670,GIL,9.09B,Apparel Manufacturing,Consumer Discretionary
+671,DINO,9.06B,Oil & Gas Refining & Marketing,Energy
+672,KNSL,9.05B,Insurance - Property & Casualty,Financials
+673,PLNT,9.04B,Leisure,Consumer Discretionary
+674,KVYO,9.00B,Software - Application,Technology
+675,PSO,8.87B,Publishing,Communication Services
+676,OGE,8.80B,Utilities - Regulated Electric,Utilities
+677,LUMN,8.71B,Telecom Services,Communication Services
+678,UWMC,8.70B,Mortgage Finance,Financials
+679,MOH,8.68B,Healthcare Plans,Healthcare
+680,RRC,8.63B,Oil & Gas Exploration & Production,Energy
+681,FRT,8.61B,REIT - Retail,Real Estate
+682,EDU,8.61B,Education & Training Services,Consumer Staples
+683,AM,8.59B,Oil & Gas Midstream,Energy
+684,KT,8.58B,Telecom Services,Communication Services
+685,DVA,8.57B,Medical Care Facilities,Healthcare
+686,LNC,8.57B,Insurance - Life,Financials
+687,KNX,8.56B,Trucking,Industrials
+688,HIMS,8.50B,Drug Manufacturers - Specialty & Generic,Healthcare
+689,AHR,8.50B,REIT - Healthcare Facilities,Real Estate
+690,CAG,8.47B,Packaged Foods,Consumer Staples
+691,BIO.B,8.45B,Medical Devices,Healthcare
+692,TFII,8.45B,Trucking,Industrials
+693,LEVI,8.43B,Apparel Manufacturing,Consumer Discretionary
+694,OSK,8.38B,Farm & Heavy Construction Machinery,Industrials
+695,LAD,8.38B,Auto & Truck Dealerships,Consumer Discretionary
+696,CUBE,8.37B,REIT - Industrial,Real Estate
+697,BIRK,8.34B,Footwear & Accessories,Consumer Discretionary
+698,MOS,8.32B,Agricultural Inputs,Materials
+699,BIO,8.31B,Medical Devices,Healthcare
+700,LW,8.28B,Packaged Foods,Consumer Staples
+701,PRI,8.28B,Insurance - Life,Financials
+702,ALSN,8.27B,Auto Parts,Consumer Discretionary
+703,DOCS,8.27B,Health Information Services,Healthcare
+704,AG,8.25B,Silver,Materials
+705,CFR,8.22B,Banks - Regional,Financials
+706,ADC,8.22B,REIT - Retail,Real Estate
+707,G,8.22B,Information Technology Services,Technology
+708,CLF,8.21B,Steel,Materials
+709,UGI,8.20B,Utilities - Regulated Gas,Utilities
+710,VMI,8.19B,Conglomerates,Industrials
+711,AGCO,8.16B,Farm & Heavy Construction Machinery,Industrials
+712,ESTC,8.14B,Software - Application,Technology
+713,CADE,8.14B,Banks - Regional,Financials
+714,OMF,8.06B,Credit Services,Financials
+715,CTRE,8.06B,REIT - Healthcare Facilities,Real Estate
+716,ARE,8.03B,REIT - Office,Real Estate
+717,JBTM,8.02B,Specialty Industrial Machinery,Industrials
+718,AWI,8.01B,Building Products & Equipment,Industrials
+719,AXS,8.00B,Insurance - Specialty,Financials
+720,ATR,7.95B,Medical Instruments & Supplies,Healthcare
+721,FR,7.94B,REIT - Industrial,Real Estate
+722,ZWS,7.91B,Pollution & Treatment Controls,Industrials
+723,MOG.B,7.88B,Aerospace & Defense,Industrials
+724,BRX,7.86B,REIT - Retail,Real Estate
+725,SKM,7.82B,Telecom Services,Communication Services
+726,CMC,7.80B,Steel,Materials
+727,MOG.A,7.77B,Aerospace & Defense,Industrials
+728,AMG,7.76B,Asset Management,Financials
+729,ONTO,7.70B,Semiconductor Equipment & Materials,Technology
+730,VFC,7.69B,Apparel Manufacturing,Consumer Discretionary
+731,NNN,7.67B,REIT - Retail,Real Estate
+732,AN,7.66B,Auto & Truck Dealerships,Consumer Discretionary
+733,R,7.65B,Rental & Leasing Services,Industrials
+734,MUSA,7.62B,Specialty Retail,Consumer Discretionary
+735,AVTR,7.62B,Medical Instruments & Supplies,Healthcare
+736,BBU,7.50B,Conglomerates,Industrials
+737,MOD,7.50B,Auto Parts,Consumer Discretionary
+738,TX,7.47B,Steel,Materials
+739,NFG,7.44B,Oil & Gas Integrated,Energy
+740,EMN,7.44B,Specialty Chemicals,Materials
+741,IBP,7.40B,Residential Construction,Consumer Discretionary
+742,HBM,7.37B,Copper,Materials
+743,VNO,7.36B,REIT - Office,Real Estate
+744,ELP,7.34B,Utilities - Regulated Electric,Utilities
+745,ELPC,7.34B,Utilities - Regulated Electric,Utilities
+746,SNV,7.28B,Banks - Regional,Financials
+747,EXP,7.26B,Building Materials,Materials
+748,HESM,7.25B,Oil & Gas Midstream,Energy
+749,TTC,7.24B,Tools & Accessories,Industrials
+750,AMTM,7.21B,Specialty Business Services,Industrials
+751,QS,7.20B,Auto Parts,Consumer Discretionary
+752,AL,7.16B,Rental & Leasing Services,Industrials
+753,TFPM,7.15B,Other Precious Metals & Mining,Materials
+754,INGR,7.13B,Packaged Foods,Consumer Staples
+755,JXN,7.13B,Insurance - Life,Financials
+756,BVN,7.11B,Other Precious Metals & Mining,Materials
+757,STAG,7.10B,REIT - Industrial,Real Estate
+758,NEU,7.07B,Specialty Chemicals,Materials
+759,FLR,7.04B,Engineering & Construction,Industrials
+760,EGO,7.04B,Gold,Materials
+761,ESAB,7.03B,Metal Fabrication,Industrials
+762,VOYA,7.00B,Financial Conglomerates,Financials
+763,SSD,6.99B,Lumber & Wood Production,Materials
+764,TAL,6.96B,Education & Training Services,Consumer Staples
+765,PJT,6.94B,Capital Markets,Financials
+766,BETA,6.93B,Aerospace & Defense,Industrials
+767,MHK,6.93B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+768,GGB,6.90B,Steel,Materials
+769,PB,6.90B,Banks - Regional,Financials
+770,ORA,6.89B,Utilities - Renewable,Utilities
+771,ZK,6.85B,Auto Manufacturers,Consumer Discretionary
+772,STWD,6.85B,REIT - Mortgage,Real Estate
+773,JHG,6.82B,Asset Management,Financials
+774,IDA,6.81B,Utilities - Regulated Electric,Utilities
+775,PRIM,6.80B,Engineering & Construction,Industrials
+776,PFSI,6.78B,Mortgage Finance,Financials
+777,OR,6.75B,Gold,Materials
+778,PSN,6.74B,Information Technology Services,Technology
+779,FSS,6.73B,Pollution & Treatment Controls,Industrials
+780,OBDC,6.67B,Asset Management,Financials
+781,BYD,6.66B,Resorts & Casinos,Consumer Discretionary
+782,BLSH,6.63B,Software - Infrastructure,Technology
+783,FND,6.63B,Home Improvement Retail,Consumer Discretionary
+784,OTF,6.61B,Asset Management,Financials
+785,THG,6.61B,Insurance - Property & Casualty,Financials
+786,AXTA,6.60B,Specialty Chemicals,Materials
+787,ADT,6.59B,Security & Protection Services,Industrials
+788,LOAR,6.59B,Aerospace & Defense,Industrials
+789,ICL,6.54B,Agricultural Inputs,Materials
+790,FAF,6.50B,Insurance - Specialty,Financials
+791,BXSL,6.50B,Asset Management,Financials
+792,MTG,6.47B,Insurance - Specialty,Financials
+793,DLB,6.45B,Specialty Business Services,Industrials
+794,EAT,6.44B,Restaurants,Consumer Discretionary
+795,CRK,6.44B,Oil & Gas Exploration & Production,Energy
+796,M,6.43B,Department Stores,Consumer Discretionary
+797,TXNM,6.40B,Utilities - Regulated Electric,Utilities
+798,CWAN,6.38B,Software - Application,Technology
+799,TRNO,6.35B,REIT - Industrial,Real Estate
+800,CIG,6.34B,Utilities - Diversified,Utilities
+801,CIG.C,6.34B,Utilities - Diversified,Utilities
+802,MSA,6.33B,Security & Protection Services,Industrials
+803,PIPR,6.32B,Capital Markets,Financials
+804,CAVA,6.32B,Restaurants,Consumer Discretionary
+805,ESI,6.31B,Specialty Chemicals,Materials
+806,GKOS,6.27B,Medical Devices,Healthcare
+807,FNB,6.27B,Banks - Regional,Financials
+808,FBIN,6.26B,Building Products & Equipment,Industrials
+809,BOOT,6.25B,Apparel Retail,Consumer Discretionary
+810,CWEN.A,6.23B,Utilities - Renewable,Utilities
+811,ESNT,6.21B,Insurance - Specialty,Financials
+812,ACHR,6.18B,Aerospace & Defense,Industrials
+813,NXE,6.18B,Uranium,Energy
+814,RITM,6.15B,REIT - Mortgage,Real Estate
+815,HR,6.15B,REIT - Healthcare Facilities,Real Estate
+816,RHP,6.15B,REIT - Hotel & Motel,Real Estate
+817,SEE,6.13B,Packaging & Containers,Consumer Discretionary
+818,KD,6.13B,Information Technology Services,Technology
+819,FOUR,6.13B,Software - Infrastructure,Technology
+820,TMHC,6.09B,Residential Construction,Consumer Discretionary
+821,GXO,6.08B,Integrated Freight & Logistics,Industrials
+822,EPRT,6.06B,REIT - Retail,Real Estate
+823,KMX,6.06B,Auto & Truck Dealerships,Consumer Discretionary
+824,TKR,6.05B,Tools & Accessories,Industrials
+825,LPX,6.05B,Building Products & Equipment,Industrials
+826,GATX,6.04B,Rental & Leasing Services,Industrials
+827,COMP,6.03B,Real Estate Services,Real Estate
+828,CHE,6.03B,Medical Care Facilities,Healthcare
+829,BLCO,6.01B,Medical Instruments & Supplies,Healthcare
+830,ALK,6.00B,Airlines,Industrials
+831,KEX,5.99B,Marine Shipping,Industrials
+832,NOV,5.96B,Oil & Gas Equipment & Services,Energy
+833,MNSO,5.96B,Specialty Retail,Consumer Discretionary
+834,PRMB,5.96B,Beverages - Non-Alcoholic,Consumer Staples
+835,RLI,5.90B,Insurance - Property & Casualty,Financials
+836,LEA,5.90B,Auto Parts,Consumer Discretionary
+837,BMA,5.89B,Banks - Regional,Financials
+838,LMND,5.88B,Insurance - Property & Casualty,Financials
+839,KNTK,5.88B,Oil & Gas Midstream,Energy
+840,ARW,5.85B,Electronics & Computer Distribution,Technology
+841,HXL,5.83B,Aerospace & Defense,Industrials
+842,PL,5.80B,Aerospace & Defense,Industrials
+843,WH,5.80B,Lodging,Consumer Discretionary
+844,SITE,5.78B,Industrial Distribution,Industrials
+845,MIR,5.78B,Specialty Industrial Machinery,Industrials
+846,SGHC,5.78B,Gambling,Consumer Discretionary
+847,SWX,5.78B,Utilities - Regulated Gas,Utilities
+848,MTN,5.76B,Resorts & Casinos,Consumer Discretionary
+849,RAL,5.74B,Electronic Components,Technology
+850,LTH,5.73B,Leisure,Consumer Discretionary
+851,SOBO,5.71B,Oil & Gas Midstream,Energy
+852,GBCI,5.71B,Banks - Regional,Financials
+853,STVN,5.71B,Medical Instruments & Supplies,Healthcare
+854,MSGS,5.70B,Entertainment,Communication Services
+855,DAR,5.70B,Packaged Foods,Consumer Staples
+856,GTES,5.70B,Specialty Industrial Machinery,Industrials
+857,SMR,5.67B,Specialty Industrial Machinery,Industrials
+858,BFAM,5.67B,Personal Services,Consumer Discretionary
+859,HOMB,5.60B,Banks - Regional,Financials
+860,YOU,5.57B,Software - Application,Technology
+861,TFX,5.57B,Medical Instruments & Supplies,Healthcare
+862,MAIN,5.54B,Asset Management,Financials
+863,MTDR,5.54B,Oil & Gas Exploration & Production,Energy
+864,KBR,5.53B,Engineering & Construction,Industrials
+865,ENIC,5.52B,Utilities - Regulated Electric,Utilities
+866,BIPC,5.50B,Utilities - Regulated Gas,Utilities
+867,BILL,5.50B,Software - Application,Technology
+868,BKH,5.48B,Utilities - Regulated Gas,Utilities
+869,HRB,5.45B,Personal Services,Consumer Discretionary
+870,BMI,5.44B,Scientific & Technical Instruments,Technology
+871,PACS,5.42B,Medical Care Facilities,Healthcare
+872,ENS,5.41B,Electrical Equipment & Parts,Industrials
+873,THO,5.40B,Recreational Vehicles,Consumer Discretionary
+874,ACA,5.39B,Engineering & Construction,Industrials
+875,POR,5.39B,Utilities - Regulated Electric,Utilities
+876,VNT,5.37B,Scientific & Technical Instruments,Technology
+877,REZI,5.36B,Industrial Distribution,Industrials
+878,FLG,5.35B,Banks - Regional,Financials
+879,TEO,5.34B,Telecom Services,Communication Services
+880,INGM,5.32B,Information Technology Services,Technology
+881,TKC,5.31B,Telecom Services,Communication Services
+882,CSW,5.30B,Specialty Industrial Machinery,Industrials
+883,ESE,5.28B,Scientific & Technical Instruments,Technology
+884,ABCB,5.28B,Banks - Regional,Financials
+885,MRP,5.27B,REIT - Residential,Real Estate
+886,WEX,5.27B,Software - Infrastructure,Technology
+887,HRI,5.21B,Rental & Leasing Services,Industrials
+888,CNX,5.21B,Oil & Gas Exploration & Production,Energy
+889,MCY,5.20B,Insurance - Property & Casualty,Financials
+890,ANF,5.19B,Apparel Retail,Consumer Discretionary
+891,AUB,5.18B,Banks - Regional,Financials
+892,VIST,5.18B,Oil & Gas Exploration & Production,Energy
+893,KRG,5.17B,REIT - Retail,Real Estate
+894,VIRT,5.16B,Capital Markets,Financials
+895,S,5.15B,Software - Infrastructure,Technology
+896,FCN,5.15B,Consulting Services,Industrials
+897,WTM,5.13B,Insurance - Property & Casualty,Financials
+898,MC,5.13B,Capital Markets,Financials
+899,POST,5.13B,Packaged Foods,Consumer Staples
+900,PAM,5.09B,Utilities - Independent Power Producers,Utilities
+901,FRO,5.08B,Oil & Gas Midstream,Energy
+902,GPI,5.07B,Auto & Truck Dealerships,Consumer Discretionary
+903,ST,5.07B,Scientific & Technical Instruments,Technology
+904,MTH,5.04B,Residential Construction,Consumer Discretionary
+905,GVA,5.02B,Engineering & Construction,Industrials
+906,TGS,5.02B,Oil & Gas Integrated,Energy
+907,HHH,5.00B,Real Estate - Development,Real Estate
+908,CPA,4.98B,Airlines,Industrials
+909,GOLF,4.97B,Leisure,Consumer Discretionary
+910,MAC,4.96B,REIT - Retail,Real Estate
+911,WK,4.96B,Software - Application,Technology
+912,BCO,4.93B,Security & Protection Services,Industrials
+913,SR,4.93B,Utilities - Regulated Gas,Utilities
+914,GHC,4.90B,Education & Training Services,Consumer Staples
+915,SKY,4.87B,Residential Construction,Consumer Discretionary
+916,AVAL,4.85B,Banks - Regional,Financials
+917,KRC,4.83B,REIT - Office,Real Estate
+918,RDN,4.83B,Insurance - Specialty,Financials
+919,WFG,4.83B,Lumber & Wood Production,Materials
+920,STUB,4.82B,Internet Retail,Consumer Discretionary
+921,BC,4.81B,Recreational Vehicles,Consumer Discretionary
+922,LAZ,4.81B,Capital Markets,Financials
+923,AX,4.81B,Banks - Regional,Financials
+924,BDC,4.81B,Communication Equipment,Technology
+925,MSM,4.80B,Industrial Distribution,Industrials
+926,MUR,4.78B,Oil & Gas Exploration & Production,Energy
+927,NNI,4.76B,Credit Services,Financials
+928,CE,4.75B,Chemicals,Materials
+929,NE,4.74B,Oil & Gas Drilling,Energy
+930,WPP,4.74B,Advertising Agencies,Communication Services
+931,ABG,4.71B,Auto & Truck Dealerships,Consumer Discretionary
+932,QTWO,4.70B,Software - Application,Technology
+933,PHI,4.70B,Telecom Services,Communication Services
+934,SNDR,4.69B,Trucking,Industrials
+935,NIQ,4.68B,Information Technology Services,Technology
+936,ZETA,4.63B,Software - Infrastructure,Technology
+937,NPO,4.62B,Specialty Industrial Machinery,Industrials
+938,FG,4.61B,Insurance - Life,Financials
+939,OGS,4.61B,Utilities - Regulated Gas,Utilities
+940,NJR,4.61B,Utilities - Regulated Gas,Utilities
+941,AROC,4.61B,Oil & Gas Equipment & Services,Energy
+942,RIG,4.60B,Oil & Gas Drilling,Energy
+943,LEU,4.58B,Uranium,Energy
+944,ELF,4.57B,Household & Personal Products,Consumer Staples
+945,MMS,4.57B,Specialty Business Services,Industrials
+946,IFS,4.57B,Banks - Regional,Financials
+947,GPK,4.56B,Packaging & Containers,Consumer Discretionary
+948,TNL,4.56B,Travel Services,Consumer Discretionary
+949,ECG,4.52B,Engineering & Construction,Industrials
+950,AQN,4.50B,Utilities - Diversified,Utilities
+951,BGSI,4.48B,Auto & Truck Dealerships,Consumer Discretionary
+952,AGX,4.45B,Engineering & Construction,Industrials
+953,TDS,4.44B,Telecom Services,Communication Services
+954,ALH,4.44B,Specialty Industrial Machinery,Industrials
+955,RSI,4.42B,Gambling,Consumer Discretionary
+956,VSCO,4.42B,Apparel Retail,Consumer Discretionary
+957,HGTY,4.42B,Insurance - Property & Casualty,Financials
+958,ASB,4.40B,Banks - Regional,Financials
+959,KNF,4.40B,Building Materials,Materials
+960,DOCN,4.39B,Software - Infrastructure,Technology
+961,HCC,4.38B,Coking Coal,Materials
+962,WHR,4.37B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+963,CNR,4.37B,Thermal Coal,Energy
+964,CSAN,4.36B,Oil & Gas Refining & Marketing,Energy
+965,OSCR,4.34B,Healthcare Plans,Healthcare
+966,MGY,4.33B,Oil & Gas Exploration & Production,Energy
+967,BOX,4.33B,Software - Infrastructure,Technology
+968,LB,4.33B,Oil & Gas Equipment & Services,Energy
+969,AEO,4.32B,Apparel Retail,Consumer Discretionary
+970,FSK,4.31B,Asset Management,Financials
+971,ATMU,4.30B,Auto Parts,Consumer Discretionary
+972,AD,4.28B,Telecom Services,Communication Services
+973,TAC,4.28B,Utilities - Independent Power Producers,Utilities
+974,LPL,4.24B,Consumer Electronics,Technology
+975,KBH,4.22B,Residential Construction,Consumer Discretionary
+976,SLGN,4.22B,Packaging & Containers,Consumer Discretionary
+977,CUZ,4.21B,REIT - Office,Real Estate
+978,CAAP,4.21B,Airports & Air Services,Industrials
+979,CHH,4.20B,Lodging,Consumer Discretionary
+980,PRM,4.20B,Specialty Chemicals,Materials
+981,GBTG,4.19B,Travel Services,Consumer Discretionary
+982,HASI,4.19B,Asset Management,Financials
+983,SON,4.18B,Packaging & Containers,Consumer Discretionary
+984,UGP,4.17B,Oil & Gas Refining & Marketing,Energy
+985,IRT,4.15B,REIT - Residential,Real Estate
+986,AGO,4.13B,Insurance - Specialty,Financials
+987,BBWI,4.10B,Specialty Retail,Consumer Discretionary
+988,AKO.A,4.08B,Beverages - Non-Alcoholic,Consumer Staples
+989,AKO.B,4.08B,Beverages - Non-Alcoholic,Consumer Staples
+990,SFBS,4.07B,Banks - Regional,Financials
+991,XXI,4.07B,-,-
+992,CRC,4.06B,Oil & Gas Exploration & Production,Energy
+993,ENVA,4.06B,Credit Services,Financials
+994,SSL,4.05B,Specialty Chemicals,Materials
+995,PAY,4.04B,Software - Infrastructure,Technology
+996,GPOR,4.03B,Oil & Gas Exploration & Production,Energy
+997,SKT,4.01B,REIT - Retail,Real Estate
+998,MDU,4.01B,Utilities - Regulated Gas,Utilities
+999,SXT,3.99B,Specialty Chemicals,Materials
+1000,VVV,3.96B,Auto & Truck Dealerships,Consumer Discretionary
+1001,ALE,3.95B,Utilities - Diversified,Utilities
+1002,CNO,3.92B,Insurance - Life,Financials
+1003,OUT,3.91B,REIT - Specialty,Real Estate
+1004,UCB,3.91B,Banks - Regional,Financials
+1005,HNGE,3.90B,Health Information Services,Healthcare
+1006,MWA,3.90B,Specialty Industrial Machinery,Industrials
+1007,HAE,3.87B,Medical Devices,Healthcare
+1008,BRBR,3.85B,Packaged Foods,Consumer Staples
+1009,FHI,3.84B,Asset Management,Financials
+1010,NP,3.84B,Insurance - Property & Casualty,Financials
+1011,CWEN,3.83B,Utilities - Renewable,Utilities
+1012,PII,3.83B,Recreational Vehicles,Consumer Discretionary
+1013,NSA,3.81B,REIT - Industrial,Real Estate
+1014,EPR,3.80B,REIT - Specialty,Real Estate
+1015,BRC,3.79B,Security & Protection Services,Industrials
+1016,HGV,3.78B,Resorts & Casinos,Consumer Discretionary
+1017,INSP,3.78B,Medical Devices,Healthcare
+1018,VAL,3.78B,Oil & Gas Equipment & Services,Energy
+1019,TBBB,3.78B,Discount Stores,Consumer Staples
+1020,TREX,3.76B,Building Products & Equipment,Industrials
+1021,MATX,3.70B,Marine Shipping,Industrials
+1022,KTB,3.70B,Apparel Manufacturing,Consumer Discretionary
+1023,NHI,3.68B,REIT - Healthcare Facilities,Real Estate
+1024,WHD,3.67B,Oil & Gas Equipment & Services,Energy
+1025,AB,3.65B,Asset Management,Financials
+1026,JOE,3.63B,Real Estate - Diversified,Real Estate
+1027,KFY,3.63B,Staffing & Employment Services,Industrials
+1028,COLD,3.62B,REIT - Industrial,Real Estate
+1029,BBAR,3.62B,Banks - Regional,Financials
+1030,SHAK,3.62B,Restaurants,Consumer Discretionary
+1031,CBT,3.62B,Specialty Chemicals,Materials
+1032,NVST,3.60B,Medical Instruments & Supplies,Healthcare
+1033,SIG,3.60B,Luxury Goods,Consumer Discretionary
+1034,CALX,3.58B,Software - Infrastructure,Technology
+1035,PBF,3.56B,Oil & Gas Refining & Marketing,Energy
+1036,TPC,3.56B,Engineering & Construction,Industrials
+1037,GFF,3.55B,Building Products & Equipment,Industrials
+1038,BTU,3.55B,Thermal Coal,Energy
+1039,MHO,3.53B,Residential Construction,Consumer Discretionary
+1040,CWK,3.53B,Real Estate Services,Real Estate
+1041,RNST,3.52B,Banks - Regional,Financials
+1042,GNW,3.51B,Insurance - Life,Financials
+1043,PVH,3.49B,Apparel Manufacturing,Consumer Discretionary
+1044,MIAX,3.48B,Capital Markets,Financials
+1045,BNL,3.47B,REIT - Diversified,Real Estate
+1046,FUBO,3.47B,Broadcasting,Communication Services
+1047,BXMT,3.46B,REIT - Mortgage,Real Estate
+1048,ARX,3.46B,Insurance Brokers,Financials
+1049,HAYW,3.45B,Electrical Equipment & Parts,Industrials
+1050,WRBY,3.44B,Medical Instruments & Supplies,Healthcare
+1051,BKU,3.44B,Banks - Regional,Financials
+1052,YETI,3.43B,Leisure,Consumer Discretionary
+1053,ASAN,3.43B,Software - Application,Technology
+1054,KAI,3.41B,Specialty Industrial Machinery,Industrials
+1055,AHL,3.40B,Insurance - Property & Casualty,Financials
+1056,ATGE,3.40B,Education & Training Services,Consumer Staples
+1057,CDP,3.40B,REIT - Office,Real Estate
+1058,BFH,3.39B,Credit Services,Financials
+1059,TEX,3.39B,Farm & Heavy Construction Machinery,Industrials
+1060,SLG,3.39B,REIT - Office,Real Estate
+1061,HTGC,3.37B,Asset Management,Financials
+1062,RYN,3.37B,REIT - Specialty,Real Estate
+1063,APAM,3.35B,Asset Management,Financials
+1064,GEF.B,3.34B,Packaging & Containers,Consumer Discretionary
+1065,SMG,3.34B,Agricultural Inputs,Materials
+1066,AIR,3.32B,Aerospace & Defense,Industrials
+1067,FBP,3.29B,Banks - Regional,Financials
+1068,MH,3.26B,Education & Training Services,Consumer Staples
+1069,FUL,3.25B,Specialty Chemicals,Materials
+1070,UNF,3.24B,Specialty Business Services,Industrials
+1071,AZZ,3.23B,Specialty Business Services,Industrials
+1072,GEF,3.23B,Packaging & Containers,Consumer Discretionary
+1073,KGS,3.21B,Oil & Gas Equipment & Services,Energy
+1074,TTAM,3.20B,Building Materials,Materials
+1075,SPHR,3.20B,Entertainment,Communication Services
+1076,CNS,3.20B,Asset Management,Financials
+1077,KEN,3.18B,Utilities - Independent Power Producers,Utilities
+1078,TGNA,3.17B,Broadcasting,Communication Services
+1079,SA,3.17B,Gold,Materials
+1080,CBU,3.15B,Banks - Regional,Financials
+1081,AVA,3.14B,Utilities - Diversified,Utilities
+1082,FBK,3.14B,Banks - Regional,Financials
+1083,EE,3.12B,Oil & Gas Midstream,Energy
+1084,CVI,3.12B,Oil & Gas Refining & Marketing,Energy
+1085,CPRI,3.11B,Luxury Goods,Consumer Discretionary
+1086,LBRT,3.11B,Oil & Gas Equipment & Services,Energy
+1087,WU,3.11B,Credit Services,Financials
+1088,BSM,3.08B,Oil & Gas Exploration & Production,Energy
+1089,RH,3.08B,Specialty Retail,Consumer Discretionary
+1090,BANC,3.08B,Banks - Regional,Financials
+1091,SEI,3.07B,Oil & Gas Equipment & Services,Energy
+1092,MPW,3.06B,REIT - Healthcare Facilities,Real Estate
+1093,BRSL,3.06B,Gambling,Consumer Discretionary
+1094,KAR,3.04B,Auto & Truck Dealerships,Consumer Discretionary
+1095,SKE,3.02B,Other Industrial Metals & Mining,Materials
+1096,CPK,3.01B,Utilities - Regulated Gas,Utilities
+1097,FSM,3.00B,Gold,Materials
+1098,PAGS,3.00B,Software - Infrastructure,Technology
+1099,USAC,2.98B,Oil & Gas Equipment & Services,Energy
+1100,CXT,2.98B,Specialty Industrial Machinery,Industrials
+1101,GLOB,2.97B,Information Technology Services,Technology
+1102,PBH,2.95B,Drug Manufacturers - Specialty & Generic,Healthcare
+1103,LXP,2.94B,REIT - Industrial,Real Estate
+1104,LCII,2.93B,Recreational Vehicles,Consumer Discretionary
+1105,ATHM,2.90B,Internet Content & Information,Communication Services
+1106,GRBK,2.90B,Residential Construction,Consumer Discretionary
+1107,HIW,2.90B,REIT - Office,Real Estate
+1108,HP,2.90B,Oil & Gas Drilling,Energy
+1109,RLX,2.89B,Tobacco,Consumer Staples
+1110,BKE,2.89B,Apparel Retail,Consumer Discretionary
+1111,NUVB,2.89B,Biotechnology,Healthcare
+1112,TDC,2.89B,Software - Infrastructure,Technology
+1113,TPH,2.88B,Residential Construction,Consumer Discretionary
+1114,CGAU,2.88B,Gold,Materials
+1115,WOR,2.88B,Metal Fabrication,Industrials
+1116,APLE,2.87B,REIT - Hotel & Motel,Real Estate
+1117,NATL,2.87B,Software - Application,Technology
+1118,CBZ,2.86B,Specialty Business Services,Industrials
+1119,REVG,2.86B,Farm & Heavy Construction Machinery,Industrials
+1120,AWR,2.85B,Utilities - Regulated Water,Utilities
+1121,ABM,2.85B,Specialty Business Services,Industrials
+1122,BCC,2.84B,Lumber & Wood Production,Materials
+1123,CNK,2.84B,Entertainment,Communication Services
+1124,BBAI,2.84B,Information Technology Services,Technology
+1125,SXI,2.84B,Specialty Industrial Machinery,Industrials
+1126,TNET,2.84B,Staffing & Employment Services,Industrials
+1127,AVNT,2.82B,Specialty Chemicals,Materials
+1128,CMBT,2.82B,Oil & Gas Midstream,Energy
+1129,LRN,2.81B,Education & Training Services,Consumer Staples
+1130,HAFN,2.81B,Marine Shipping,Industrials
+1131,AAUC,2.80B,Gold,Materials
+1132,COTY,2.79B,Household & Personal Products,Consumer Staples
+1133,AAP,2.79B,Auto Parts,Consumer Discretionary
+1134,AERO,2.77B,Airlines,Industrials
+1135,EXK,2.77B,Silver,Materials
+1136,RHI,2.76B,Staffing & Employment Services,Industrials
+1137,HG,2.76B,Insurance - Reinsurance,Financials
+1138,TDW,2.76B,Oil & Gas Equipment & Services,Energy
+1139,BKV,2.75B,Oil & Gas Exploration & Production,Energy
+1140,BOH,2.75B,Banks - Regional,Financials
+1141,DBRG,2.75B,Asset Management,Financials
+1142,TR,2.74B,Confectioners,Consumer Staples
+1143,DRD,2.73B,Gold,Materials
+1144,PFS,2.72B,Banks - Regional,Financials
+1145,ATS,2.72B,Specialty Industrial Machinery,Industrials
+1146,AKR,2.70B,REIT - Retail,Real Estate
+1147,ASH,2.70B,Specialty Chemicals,Materials
+1148,ERO,2.70B,Copper,Materials
+1149,ZGN,2.69B,Apparel Manufacturing,Consumer Discretionary
+1150,RCUS,2.69B,Biotechnology,Healthcare
+1151,RNG,2.69B,Software - Application,Technology
+1152,MANU,2.68B,Entertainment,Communication Services
+1153,MTRN,2.66B,Other Industrial Metals & Mining,Materials
+1154,DAN,2.66B,Auto Parts,Consumer Discretionary
+1155,KSS,2.66B,Department Stores,Consumer Discretionary
+1156,CTRI,2.65B,Utilities - Regulated Gas,Utilities
+1157,CEPU,2.63B,Utilities - Regulated Electric,Utilities
+1158,DXC,2.63B,Information Technology Services,Technology
+1159,CWT,2.63B,Utilities - Regulated Water,Utilities
+1160,GENI,2.63B,Internet Content & Information,Communication Services
+1161,SUNC,2.62B,Waste Management,Industrials
+1162,OII,2.61B,Oil & Gas Equipment & Services,Energy
+1163,SPNT,2.60B,Insurance - Reinsurance,Financials
+1164,UE,2.60B,REIT - Retail,Real Estate
+1165,MSGE,2.58B,Leisure,Consumer Discretionary
+1166,BHC,2.58B,Drug Manufacturers - Specialty & Generic,Healthcare
+1167,BB,2.57B,Software - Infrastructure,Technology
+1168,WBI,2.57B,Oil & Gas Equipment & Services,Energy
+1169,HOG,2.56B,Recreational Vehicles,Consumer Discretionary
+1170,ITGR,2.55B,Medical Devices,Healthcare
+1171,OLN,2.54B,Chemicals,Materials
+1172,CON,2.54B,Medical Care Facilities,Healthcare
+1173,CMPO,2.54B,Metal Fabrication,Industrials
+1174,CSTM,2.53B,Aluminum,Materials
+1175,BBUC,2.53B,Asset Management,Financials
+1176,RXO,2.52B,Trucking,Industrials
+1177,CIVI,2.52B,Oil & Gas Exploration & Production,Energy
+1178,VTMX,2.52B,Real Estate - Development,Real Estate
+1179,GRND,2.49B,Software - Application,Technology
+1180,IHS,2.48B,Real Estate Services,Real Estate
+1181,CUBI,2.47B,Banks - Regional,Financials
+1182,TGLS,2.47B,Building Materials,Materials
+1183,AMBP,2.46B,Packaging & Containers,Consumer Discretionary
+1184,VIA,2.46B,Software - Application,Technology
+1185,STNG,2.45B,Oil & Gas Midstream,Energy
+1186,CCU,2.45B,Beverages - Brewers,Consumer Staples
+1187,BKD,2.44B,Medical Care Facilities,Healthcare
+1188,FCPT,2.44B,REIT - Retail,Real Estate
+1189,SII,2.43B,Asset Management,Financials
+1190,CRGY,2.42B,Oil & Gas Exploration & Production,Energy
+1191,HCI,2.42B,Insurance - Property & Casualty,Financials
+1192,KMPR,2.42B,Insurance - Property & Casualty,Financials
+1193,DBD,2.41B,Software - Application,Technology
+1194,SID,2.40B,Steel,Materials
+1195,CURB,2.40B,REIT - Retail,Real Estate
+1196,KWR,2.39B,Specialty Chemicals,Materials
+1197,DKL,2.39B,Oil & Gas Refining & Marketing,Energy
+1198,INSW,2.39B,Oil & Gas Midstream,Energy
+1199,LION,2.38B,Entertainment,Communication Services
+1200,DEI,2.37B,REIT - Office,Real Estate
+1201,OI,2.37B,Packaging & Containers,Consumer Discretionary
+1202,AMR,2.36B,Coking Coal,Materials
+1203,TIC,2.35B,Specialty Business Services,Industrials
+1204,LU,2.34B,Credit Services,Financials
+1205,BTE,2.34B,Oil & Gas Exploration & Production,Energy
+1206,GEO,2.33B,Security & Protection Services,Industrials
+1207,LC,2.32B,Banks - Regional,Financials
+1208,FLO,2.27B,Packaged Foods,Consumer Staples
+1209,CLVT,2.27B,Information Technology Services,Technology
+1210,SM,2.27B,Oil & Gas Exploration & Production,Energy
+1211,BBT,2.26B,Banks - Regional,Financials
+1212,TRN,2.26B,Railroads,Industrials
+1213,HI,2.25B,Specialty Industrial Machinery,Industrials
+1214,IVT,2.25B,REIT - Retail,Real Estate
+1215,ZIM,2.25B,Marine Shipping,Industrials
+1216,NOG,2.25B,Oil & Gas Exploration & Production,Energy
+1217,PHIN,2.23B,Auto Parts,Consumer Discretionary
+1218,KMT,2.22B,Tools & Accessories,Industrials
+1219,SAH,2.22B,Auto & Truck Dealerships,Consumer Discretionary
+1220,ATKR,2.19B,Electrical Equipment & Parts,Industrials
+1221,EPAC,2.19B,Specialty Industrial Machinery,Industrials
+1222,PK,2.18B,REIT - Hotel & Motel,Real Estate
+1223,STC,2.18B,Insurance - Property & Casualty,Financials
+1224,AI,2.16B,Software - Infrastructure,Technology
+1225,DQ,2.16B,Semiconductor Equipment & Materials,Technology
+1226,WD,2.14B,Mortgage Finance,Financials
+1227,AORT,2.14B,Medical Devices,Healthcare
+1228,MODG,2.14B,Leisure,Consumer Discretionary
+1229,ALG,2.14B,Farm & Heavy Construction Machinery,Industrials
+1230,NGVT,2.14B,Specialty Chemicals,Materials
+1231,HTH,2.13B,Financial Conglomerates,Financials
+1232,TSLX,2.13B,Asset Management,Financials
+1233,SAM,2.10B,Beverages - Brewers,Consumer Staples
+1234,NTB,2.08B,Banks - Diversified,Financials
+1235,VSH,2.06B,Semiconductors,Technology
+1236,DK,2.06B,Oil & Gas Refining & Marketing,Energy
+1237,ASGN,2.05B,Information Technology Services,Technology
+1238,PARR,2.04B,Oil & Gas Refining & Marketing,Energy
+1239,IMAX,2.04B,Entertainment,Communication Services
+1240,RVLV,2.03B,Internet Retail,Consumer Discretionary
+1241,HE,2.01B,Utilities - Regulated Electric,Utilities
+1242,VAC,2.01B,Resorts & Casinos,Consumer Discretionary
+1243,DHT,2.00B,Oil & Gas Midstream,Energy
+1244,TPB,2.00B,Tobacco,Consumer Staples
+1245,PRKS,2.00B,Leisure,Consumer Discretionary
+1246,UNFI,2.00B,Food Distribution,Consumer Staples
+1247,AGM,2.00B,Credit Services,Financials
+1248,DX,1.99B,REIT - Mortgage,Real Estate
+1249,BUR,1.99B,Asset Management,Financials
+1250,SDRL,1.99B,Oil & Gas Drilling,Energy
+1251,CXW,1.99B,Security & Protection Services,Industrials
+1252,CXM,1.99B,Software - Application,Technology
+1253,MNR,1.98B,Oil & Gas Exploration & Production,Energy
+1254,SLVM,1.97B,Paper & Paper Products,Materials
+1255,AGM.A,1.97B,Credit Services,Financials
+1256,AGM.PRH,1.97B,-,-
+1257,TALO,1.96B,Oil & Gas Exploration & Production,Energy
+1258,FIGS,1.96B,Apparel Manufacturing,Consumer Discretionary
+1259,FIHL,1.96B,Insurance - Diversified,Financials
+1260,KN,1.95B,Electronic Components,Technology
+1261,SMA,1.94B,REIT - Industrial,Real Estate
+1262,CC,1.94B,Specialty Chemicals,Materials
+1263,NWN,1.94B,Utilities - Regulated Gas,Utilities
+1264,ESRT,1.93B,REIT - Diversified,Real Estate
+1265,EFXT,1.93B,Oil & Gas Equipment & Services,Energy
+1266,NIC,1.92B,Banks - Regional,Financials
+1267,RAMP,1.92B,Software - Infrastructure,Technology
+1268,MTX,1.92B,Specialty Chemicals,Materials
+1269,GRDN,1.92B,Medical Care Facilities,Healthcare
+1270,HNI,1.91B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1271,GEL,1.91B,Oil & Gas Midstream,Energy
+1272,EVTC,1.90B,Software - Infrastructure,Technology
+1273,ARR,1.90B,REIT - Mortgage,Real Estate
+1274,SEM,1.89B,Medical Care Facilities,Healthcare
+1275,HLIO,1.88B,Specialty Industrial Machinery,Industrials
+1276,MD,1.88B,Medical Care Facilities,Healthcare
+1277,CMRE,1.88B,Marine Shipping,Industrials
+1278,ABR,1.88B,REIT - Mortgage,Real Estate
+1279,YELP,1.88B,Internet Content & Information,Communication Services
+1280,HMN,1.87B,Insurance - Property & Casualty,Financials
+1281,XZO,1.86B,Software - Application,Technology
+1282,TNK,1.85B,Oil & Gas Midstream,Energy
+1283,HUN,1.85B,Chemicals,Materials
+1284,OGN,1.85B,Drug Manufacturers - General,Healthcare
+1285,CCS,1.85B,Real Estate - Development,Real Estate
+1286,UA,1.84B,Apparel Manufacturing,Consumer Discretionary
+1287,OFG,1.83B,Banks - Regional,Financials
+1288,UAA,1.83B,Apparel Manufacturing,Consumer Discretionary
+1289,NOMD,1.82B,Packaged Foods,Consumer Staples
+1290,FDP,1.81B,Farm Products,Consumer Staples
+1291,GNL,1.81B,REIT - Diversified,Real Estate
+1292,WS,1.81B,Steel,Materials
+1293,DFH,1.80B,Residential Construction,Consumer Discretionary
+1294,PRGO,1.80B,Drug Manufacturers - Specialty & Generic,Healthcare
+1295,CDRE,1.80B,Aerospace & Defense,Industrials
+1296,BWLP,1.79B,Marine Shipping,Industrials
+1297,RHLD,1.79B,Specialty Business Services,Industrials
+1298,SEMR,1.77B,Software - Application,Technology
+1299,FCF,1.76B,Banks - Regional,Financials
+1300,DV,1.76B,Advertising Agencies,Communication Services
+1301,SHO,1.75B,REIT - Hotel & Motel,Real Estate
+1302,SHCO,1.75B,Lodging,Consumer Discretionary
+1303,VVX,1.73B,Aerospace & Defense,Industrials
+1304,FMC,1.73B,Agricultural Inputs,Materials
+1305,AAMI,1.71B,Asset Management,Financials
+1306,DAC,1.71B,Marine Shipping,Industrials
+1307,BHE,1.70B,Electronic Components,Technology
+1308,LSPD,1.68B,Software - Application,Technology
+1309,BLX,1.68B,Banks - Regional,Financials
+1310,FLOC,1.68B,Oil & Gas Equipment & Services,Energy
+1311,WMK,1.67B,Grocery Stores,Consumer Staples
+1312,WLYB,1.67B,Publishing,Communication Services
+1313,EVEX,1.67B,Aerospace & Defense,Industrials
+1314,ROG,1.67B,Electronic Components,Technology
+1315,STEL,1.65B,Banks - Regional,Financials
+1316,LTC,1.65B,REIT - Healthcare Facilities,Real Estate
+1317,HOUS,1.64B,Real Estate Services,Real Estate
+1318,GTY,1.64B,REIT - Retail,Real Estate
+1319,PBI,1.64B,Integrated Freight & Logistics,Industrials
+1320,LZB,1.63B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1321,XPRO,1.62B,Oil & Gas Equipment & Services,Energy
+1322,LOB,1.62B,Banks - Regional,Financials
+1323,LAC,1.62B,Other Industrial Metals & Mining,Materials
+1324,TV,1.61B,Telecom Services,Communication Services
+1325,WT,1.61B,Asset Management,Financials
+1326,WLY,1.60B,Publishing,Communication Services
+1327,CDLR,1.60B,Engineering & Construction,Industrials
+1328,AMRC,1.60B,Engineering & Construction,Industrials
+1329,VOYG,1.60B,Aerospace & Defense,Industrials
+1330,IIPR,1.59B,REIT - Industrial,Real Estate
+1331,LEG,1.58B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1332,ARCO,1.58B,Restaurants,Consumer Discretionary
+1333,PGRE,1.57B,REIT - Office,Real Estate
+1334,INVX,1.55B,Oil & Gas Equipment & Services,Energy
+1335,ELME,1.53B,REIT - Residential,Real Estate
+1336,BHVN,1.53B,Biotechnology,Healthcare
+1337,MSDL,1.52B,Asset Management,Financials
+1338,ENOV,1.52B,Medical Devices,Healthcare
+1339,ALEX,1.52B,REIT - Retail,Real Estate
+1340,PAR,1.52B,Software - Application,Technology
+1341,HLF,1.51B,Packaged Foods,Consumer Staples
+1342,JMIA,1.51B,Internet Retail,Consumer Discretionary
+1343,FUN,1.51B,Leisure,Consumer Discretionary
+1344,SBH,1.51B,Specialty Retail,Consumer Discretionary
+1345,NMM,1.51B,Marine Shipping,Industrials
+1346,GLP,1.50B,Oil & Gas Midstream,Energy
+1347,VRE,1.50B,REIT - Residential,Real Estate
+1348,DNOW,1.50B,Industrial Distribution,Industrials
+1349,NBHC,1.50B,Banks - Regional,Financials
+1350,LOMA,1.50B,Building Materials,Materials
+1351,WWW,1.50B,Footwear & Accessories,Consumer Discretionary
+1352,ADNT,1.49B,Auto Parts,Consumer Discretionary
+1353,SVV,1.49B,Specialty Retail,Consumer Discretionary
+1354,AIN,1.49B,Textile Manufacturing,Consumer Discretionary
+1355,EFC,1.49B,REIT - Mortgage,Real Estate
+1356,MBC,1.48B,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1357,AAT,1.48B,REIT - Diversified,Real Estate
+1358,NTST,1.47B,REIT - Retail,Real Estate
+1359,ARLO,1.47B,Building Products & Equipment,Industrials
+1360,XHR,1.47B,REIT - Hotel & Motel,Real Estate
+1361,DOLE,1.47B,Farm Products,Consumer Staples
+1362,GBX,1.46B,Railroads,Industrials
+1363,NVRI,1.46B,Waste Management,Industrials
+1364,UTZ,1.46B,Packaged Foods,Consumer Staples
+1365,NSP,1.46B,Staffing & Employment Services,Industrials
+1366,AMPX,1.45B,Electrical Equipment & Parts,Industrials
+1367,TFIN,1.45B,Banks - Regional,Financials
+1368,LADR,1.45B,REIT - Mortgage,Real Estate
+1369,SPB,1.43B,Household & Personal Products,Consumer Staples
+1370,DCO,1.42B,Aerospace & Defense,Industrials
+1371,EDN,1.41B,Utilities - Regulated Electric,Utilities
+1372,NABL,1.41B,Information Technology Services,Technology
+1373,BTX,1.41B,Asset Management,Financials
+1374,ARI,1.40B,REIT - Mortgage,Real Estate
+1375,BY,1.40B,Banks - Regional,Financials
+1376,VYX,1.40B,Information Technology Services,Technology
+1377,CTOS,1.40B,Rental & Leasing Services,Industrials
+1378,BST,1.40B,Asset Management,Financials
+1379,TNC,1.39B,Specialty Industrial Machinery,Industrials
+1380,FLNG,1.39B,Oil & Gas Midstream,Energy
+1381,ACVA,1.38B,Auto & Truck Dealerships,Consumer Discretionary
+1382,ENR,1.38B,Electrical Equipment & Parts,Industrials
+1383,UTI,1.37B,Education & Training Services,Consumer Staples
+1384,NRP,1.37B,Thermal Coal,Energy
+1385,TUYA,1.36B,Software - Infrastructure,Technology
+1386,KW,1.36B,Real Estate Services,Real Estate
+1387,MAN,1.36B,Staffing & Employment Services,Industrials
+1388,COUR,1.35B,Education & Training Services,Consumer Staples
+1389,VET,1.35B,Oil & Gas Exploration & Production,Energy
+1390,UMH,1.35B,REIT - Residential,Real Estate
+1391,TDOC,1.35B,Health Information Services,Healthcare
+1392,FOR,1.35B,Real Estate - Development,Real Estate
+1393,THR,1.35B,Specialty Industrial Machinery,Industrials
+1394,UVV,1.34B,Tobacco,Consumer Staples
+1395,WKC,1.34B,Oil & Gas Refining & Marketing,Energy
+1396,FINV,1.34B,Credit Services,Financials
+1397,CYD,1.33B,Auto Manufacturers,Consumer Discretionary
+1398,KRP,1.32B,Oil & Gas Exploration & Production,Energy
+1399,JKS,1.32B,Solar,Technology
+1400,IDT,1.31B,Telecom Services,Communication Services
+1401,ATEN,1.31B,Software - Infrastructure,Technology
+1402,WTTR,1.31B,Oil & Gas Equipment & Services,Energy
+1403,GRC,1.30B,Specialty Industrial Machinery,Industrials
+1404,PEB,1.30B,REIT - Hotel & Motel,Real Estate
+1405,LNN,1.29B,Farm & Heavy Construction Machinery,Industrials
+1406,CTS,1.29B,Electronic Components,Technology
+1407,LUXE,1.29B,Luxury Goods,Consumer Discretionary
+1408,LUCK,1.28B,Leisure,Consumer Discretionary
+1409,ECO,1.28B,Marine Shipping,Industrials
+1410,SILA,1.27B,REIT - Healthcare Facilities,Real Estate
+1411,GOOS,1.27B,Apparel Manufacturing,Consumer Discretionary
+1412,ARDT,1.26B,Medical Care Facilities,Healthcare
+1413,NMAX,1.26B,Broadcasting,Communication Services
+1414,JBGS,1.26B,REIT - Office,Real Estate
+1415,CNMD,1.26B,Medical Devices,Healthcare
+1416,DSL,1.25B,Asset Management - Income,Financials
+1417,PRA,1.25B,Insurance - Property & Casualty,Financials
+1418,AESI,1.24B,Oil & Gas Equipment & Services,Energy
+1419,SPH,1.24B,Utilities - Regulated Gas,Utilities
+1420,PRLB,1.24B,Metal Fabrication,Industrials
+1421,RES,1.23B,Oil & Gas Equipment & Services,Energy
+1422,RDW,1.23B,Aerospace & Defense,Industrials
+1423,DFIN,1.22B,Software - Application,Technology
+1424,BORR,1.22B,Oil & Gas Drilling,Energy
+1425,BV,1.22B,Specialty Business Services,Industrials
+1426,USPH,1.21B,Medical Care Facilities,Healthcare
+1427,RERE,1.21B,Internet Retail,Consumer Discretionary
+1428,THS,1.21B,Packaged Foods,Consumer Staples
+1429,OBK,1.21B,Banks - Regional,Financials
+1430,IRS,1.21B,Real Estate Services,Real Estate
+1431,GSL,1.20B,Marine Shipping,Industrials
+1432,ORC,1.20B,REIT - Mortgage,Real Estate
+1433,PRG,1.20B,Rental & Leasing Services,Industrials
+1434,NGL,1.19B,Oil & Gas Midstream,Energy
+1435,PD,1.19B,Software - Application,Technology
+1436,CRI,1.19B,Apparel Retail,Consumer Discretionary
+1437,TTI,1.17B,Conglomerates,Industrials
+1438,BAK,1.17B,Chemicals,Materials
+1439,DEC,1.16B,Oil & Gas Integrated,Energy
+1440,PXED,1.16B,Education & Training Services,Consumer Staples
+1441,CSR,1.15B,REIT - Residential,Real Estate
+1442,GIC,1.15B,Industrial Distribution,Industrials
+1443,NVGS,1.15B,Oil & Gas Midstream,Energy
+1444,RLJ,1.15B,REIT - Hotel & Motel,Real Estate
+1445,TE,1.14B,Electrical Equipment & Parts,Industrials
+1446,VRTS,1.14B,Asset Management,Financials
+1447,CBL,1.14B,REIT - Retail,Real Estate
+1448,PX,1.13B,Asset Management,Financials
+1449,GSBD,1.13B,Asset Management,Financials
+1450,ALIT,1.12B,Software - Application,Technology
+1451,SDHC,1.12B,Real Estate - Development,Real Estate
+1452,DEA,1.12B,REIT - Office,Real Estate
+1453,WGO,1.11B,Recreational Vehicles,Consumer Discretionary
+1454,ALX,1.11B,REIT - Retail,Real Estate
+1455,YALA,1.11B,Software - Application,Technology
+1456,REX,1.11B,Chemicals,Materials
+1457,BFS,1.10B,REIT - Retail,Real Estate
+1458,DAO,1.09B,Education & Training Services,Consumer Staples
+1459,NPKI,1.09B,Oil & Gas Equipment & Services,Energy
+1460,ASA,1.09B,Asset Management,Financials
+1461,PMT,1.09B,REIT - Mortgage,Real Estate
+1462,KBDC,1.08B,Asset Management,Financials
+1463,SCL,1.08B,Specialty Chemicals,Materials
+1464,AMC,1.08B,Entertainment,Communication Services
+1465,MMI,1.08B,Real Estate Services,Real Estate
+1466,VTOL,1.07B,Oil & Gas Equipment & Services,Energy
+1467,PUMP,1.06B,Oil & Gas Equipment & Services,Energy
+1468,CWH,1.06B,Auto & Truck Dealerships,Consumer Discretionary
+1469,CIM,1.06B,REIT - Mortgage,Real Estate
+1470,BH.A,1.06B,Restaurants,Consumer Discretionary
+1471,NEXA,1.06B,Other Industrial Metals & Mining,Materials
+1472,ECVT,1.06B,Specialty Chemicals,Materials
+1473,PDM,1.05B,REIT - Office,Real Estate
+1474,LPG,1.05B,Oil & Gas Midstream,Energy
+1475,MUX,1.04B,Other Precious Metals & Mining,Materials
+1476,TWO,1.04B,REIT - Mortgage,Real Estate
+1477,HLX,1.04B,Oil & Gas Equipment & Services,Energy
+1478,SFL,1.03B,Marine Shipping,Industrials
+1479,LVWR,1.03B,Auto Manufacturers,Consumer Discretionary
+1480,YEXT,1.02B,Software - Infrastructure,Technology
+1481,ODV,1.02B,Gold,Materials
+1482,BH,1.02B,Restaurants,Consumer Discretionary
+1483,CCO,1.02B,Advertising Agencies,Communication Services
+1484,SBR,1.02B,Oil & Gas Midstream,Energy
+1485,PRSU,1.01B,Travel Services,Consumer Discretionary
+1486,SAFE,1.01B,REIT - Diversified,Real Estate
+1487,UAN,1.01B,Agricultural Inputs,Materials
+1488,VSTS,1.01B,Rental & Leasing Services,Industrials
+1489,DLX,1.00B,Conglomerates,Industrials
+1490,SUPV,997.89M,Banks - Regional,Financials
+1491,PLYM,984.38M,REIT - Industrial,Real Estate
+1492,PHR,982.08M,Health Information Services,Healthcare
+1493,MFA,981.08M,REIT - Mortgage,Real Estate
+1494,OPFI,967.26M,Credit Services,Financials
+1495,ASIC,964.70M,Insurance - Property & Casualty,Financials
+1496,SBSI,958.81M,Banks - Regional,Financials
+1497,BBDC,951.69M,Asset Management,Financials
+1498,NXDR,950.86M,Internet Content & Information,Communication Services
+1499,JBI,945.40M,Building Products & Equipment,Industrials
+1500,EIG,944.12M,Insurance - Specialty,Financials
+1501,BCSF,938.65M,Asset Management,Financials
+1502,MEG,937.15M,Waste Management,Industrials
+1503,ACEL,933.59M,Gambling,Consumer Discretionary
+1504,UVE,932.91M,Insurance - Property & Casualty,Financials
+1505,PFLT,930.63M,Asset Management,Financials
+1506,PDS,925.04M,Oil & Gas Drilling,Energy
+1507,SOC,924.86M,Oil & Gas Drilling,Energy
+1508,MNTN,922.61M,Software - Application,Technology
+1509,BOW,912.68M,Insurance - Property & Casualty,Financials
+1510,OPTU,902.08M,Telecom Services,Communication Services
+1511,VLRS,895.86M,Airlines,Industrials
+1512,EQBK,890.87M,Banks - Regional,Financials
+1513,AIV,884.41M,REIT - Residential,Real Estate
+1514,LAR,882.53M,Other Industrial Metals & Mining,Materials
+1515,TYG,881.96M,Asset Management,Financials
+1516,SG,878.33M,Restaurants,Consumer Discretionary
+1517,GES,874.32M,Apparel Retail,Consumer Discretionary
+1518,UTL,873.26M,Utilities - Diversified,Utilities
+1519,FBRT,873.19M,REIT - Mortgage,Real Estate
+1520,INR,869.94M,Oil & Gas Exploration & Production,Energy
+1521,CPF,860.76M,Banks - Regional,Financials
+1522,LDI,859.75M,Mortgage Finance,Financials
+1523,HRTG,853.83M,Insurance - Property & Casualty,Financials
+1524,MAX,851.80M,Internet Content & Information,Communication Services
+1525,NRGV,848.18M,Utilities - Renewable,Utilities
+1526,AMTB,843.56M,Banks - Regional,Financials
+1527,ANGX,843.17M,Entertainment,Communication Services
+1528,VTS,838.83M,Oil & Gas Exploration & Production,Energy
+1529,SMP,837.07M,Auto Parts,Consumer Discretionary
+1530,XIFR,836.30M,Utilities - Renewable,Utilities
+1531,CNNE,831.94M,Restaurants,Consumer Discretionary
+1532,KODK,828.08M,Specialty Business Services,Industrials
+1533,BLND,827.29M,Software - Application,Technology
+1534,FPH,822.97M,Real Estate - Development,Real Estate
+1535,PBT,818.68M,Oil & Gas Midstream,Energy
+1536,MCB,817.20M,Banks - Regional,Financials
+1537,RYI,812.96M,Metal Fabrication,Industrials
+1538,EPC,806.62M,Household & Personal Products,Consumer Staples
+1539,BALY,797.90M,Resorts & Casinos,Consumer Discretionary
+1540,NBR,797.52M,Oil & Gas Drilling,Energy
+1541,CAPL,795.77M,Oil & Gas Refining & Marketing,Energy
+1542,GOLD,791.58M,Gold,Materials
+1543,NCDL,789.35M,Asset Management,Financials
+1544,GNK,787.89M,Marine Shipping,Industrials
+1545,TDAY,787.64M,Publishing,Communication Services
+1546,HIPO,786.15M,Insurance - Property & Casualty,Financials
+1547,HTB,785.38M,Banks - Regional,Financials
+1548,TK,783.62M,Oil & Gas Midstream,Energy
+1549,PLOW,783.39M,Auto Parts,Consumer Discretionary
+1550,BFLY,772.96M,Medical Devices,Healthcare
+1551,BRSP,772.56M,REIT - Mortgage,Real Estate
+1552,OPY,768.95M,Capital Markets,Financials
+1553,CLB,768.77M,Oil & Gas Equipment & Services,Energy
+1554,FVRR,766.36M,Internet Content & Information,Communication Services
+1555,SKYH,765.67M,Real Estate - Development,Real Estate
+1556,VEL,761.66M,Mortgage Finance,Financials
+1557,AXL,759.06M,Auto Parts,Consumer Discretionary
+1558,RSKD,758.96M,Software - Application,Technology
+1559,CARS,758.43M,Internet Content & Information,Communication Services
+1560,MTUS,757.59M,Steel,Materials
+1561,CABO,751.17M,Telecom Services,Communication Services
+1562,NX,750.85M,Building Products & Equipment,Industrials
+1563,SES,748.40M,Auto Parts,Consumer Discretionary
+1564,NXRT,747.21M,REIT - Residential,Real Estate
+1565,TROX,745.99M,Chemicals,Materials
+1566,ODC,745.89M,Specialty Chemicals,Materials
+1567,GDOT,742.94M,Credit Services,Financials
+1568,NPK,740.58M,Aerospace & Defense,Industrials
+1569,EEX,729.91M,Advertising Agencies,Communication Services
+1570,NAT,726.30M,Oil & Gas Midstream,Energy
+1571,MYE,726.27M,Packaging & Containers,Consumer Discretionary
+1572,ECC,724.81M,Asset Management,Financials
+1573,CMP,720.38M,Other Industrial Metals & Mining,Materials
+1574,AHH,718.98M,REIT - Diversified,Real Estate
+1575,TRTX,716.09M,REIT - Mortgage,Real Estate
+1576,RWT,710.69M,REIT - Mortgage,Real Estate
+1577,TEN,707.70M,Oil & Gas Midstream,Energy
+1578,AGRO,707.61M,Farm Products,Consumer Staples
+1579,HUYA,699.59M,Entertainment,Communication Services
+1580,MATV,698.28M,Specialty Chemicals,Materials
+1581,GHM,697.24M,Specialty Industrial Machinery,Industrials
+1582,WLKP,695.75M,Chemicals,Materials
+1583,WSR,695.38M,REIT - Retail,Real Estate
+1584,CSV,688.85M,Personal Services,Consumer Discretionary
+1585,VTEX,679.65M,Software - Application,Technology
+1586,MSC,678.80M,Resorts & Casinos,Consumer Discretionary
+1587,SSTK,675.82M,Internet Content & Information,Communication Services
+1588,QD,672.06M,Credit Services,Financials
+1589,GRNT,667.41M,Oil & Gas Exploration & Production,Energy
+1590,HPP,666.95M,REIT - Office,Real Estate
+1591,BBW,666.84M,Specialty Retail,Consumer Discretionary
+1592,BW,666.60M,Specialty Industrial Machinery,Industrials
+1593,SMBK,665.97M,Banks - Regional,Financials
+1594,NOAH,665.41M,Asset Management,Financials
+1595,BKSY,664.64M,Specialty Business Services,Industrials
+1596,VTLE,662.72M,Oil & Gas Exploration & Production,Energy
+1597,BZH,654.94M,Residential Construction,Consumer Discretionary
+1598,MSIF,648.31M,Asset Management,Financials
+1599,SMWB,646.25M,Software - Application,Technology
+1600,WDH,645.57M,Insurance - Diversified,Financials
+1601,LXU,644.98M,Chemicals,Materials
+1602,TXO,644.26M,Oil & Gas Exploration & Production,Energy
+1603,ETD,639.21M,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1604,IIIN,637.25M,Metal Fabrication,Industrials
+1605,GETY,634.94M,Internet Content & Information,Communication Services
+1606,HOV,634.37M,Residential Construction,Consumer Discretionary
+1607,AMN,625.18M,Medical Care Facilities,Healthcare
+1608,CTEV,621.61M,Health Information Services,Healthcare
+1609,INN,615.96M,REIT - Hotel & Motel,Real Estate
+1610,SXC,613.82M,Coking Coal,Materials
+1611,FRGE,611.14M,Capital Markets,Financials
+1612,EBS,607.13M,Drug Manufacturers - Specialty & Generic,Healthcare
+1613,NPB,597.95M,Banks - Regional,Financials
+1614,HY,595.50M,Farm & Heavy Construction Machinery,Industrials
+1615,CINT,591.31M,Software - Infrastructure,Technology
+1616,BCSS,591.01M,Shell Companies,Financials
+1617,NGVC,590.57M,Grocery Stores,Consumer Staples
+1618,CPS,590.20M,Auto Parts,Consumer Discretionary
+1619,KRO,589.65M,Specialty Chemicals,Materials
+1620,UHT,586.51M,REIT - Healthcare Facilities,Real Estate
+1621,EVTL,585.75M,Aerospace & Defense,Industrials
+1622,EVAC,585.36M,Shell Companies,Financials
+1623,NPWR,584.23M,Specialty Industrial Machinery,Industrials
+1624,KREF,582.19M,REIT - Mortgage,Real Estate
+1625,GOTU,580.53M,Education & Training Services,Consumer Staples
+1626,CVLG,579.97M,Trucking,Industrials
+1627,IVR,576.43M,REIT - Mortgage,Real Estate
+1628,IBTA,576.32M,Software - Application,Technology
+1629,CTO,573.15M,REIT - Diversified,Real Estate
+1630,KOP,568.51M,Specialty Chemicals,Materials
+1631,TBN,560.77M,Oil & Gas Exploration & Production,Energy
+1632,CPAC,558.71M,Building Materials,Materials
+1633,HZO,556.80M,Specialty Retail,Consumer Discretionary
+1634,GTN.A,555.66M,Broadcasting,Communication Services
+1635,TCBX,552.29M,Banks - Regional,Financials
+1636,SNDA,551.78M,Medical Care Facilities,Healthcare
+1637,KLC,547.81M,Education & Training Services,Consumer Staples
+1638,WEAV,547.74M,Health Information Services,Healthcare
+1639,AEXA,547.04M,Shell Companies,Financials
+1640,LAW,546.80M,Software - Application,Technology
+1641,AVNS,543.57M,Medical Devices,Healthcare
+1642,EVMN,539.89M,Biotechnology,Healthcare
+1643,SD,537.59M,Oil & Gas Exploration & Production,Energy
+1644,DNA,537.10M,Biotechnology,Healthcare
+1645,TWI,536.55M,Farm & Heavy Construction Machinery,Industrials
+1646,AMBQ,536.12M,Semiconductors,Technology
+1647,ADCT,534.53M,Biotechnology,Healthcare
+1648,PKST,531.08M,REIT - Office,Real Estate
+1649,MAGN,530.08M,Paper & Paper Products,Materials
+1650,KFRC,529.05M,Staffing & Employment Services,Industrials
+1651,CRD.A,528.56M,Insurance Brokers,Financials
+1652,CRD.B,527.04M,Insurance Brokers,Financials
+1653,CION,526.53M,Asset Management,Financials
+1654,BWMX,524.95M,Specialty Retail,Consumer Discretionary
+1655,BDN,524.39M,REIT - Office,Real Estate
+1656,OXM,521.16M,Apparel Manufacturing,Consumer Discretionary
+1657,RGR,519.78M,Aerospace & Defense,Industrials
+1658,BXC,517.84M,Industrial Distribution,Industrials
+1659,GTN,516.87M,Broadcasting,Communication Services
+1660,CLCO,516.47M,Oil & Gas Midstream,Energy
+1661,NUS,516.26M,Household & Personal Products,Consumer Staples
+1662,ZKH,513.00M,Internet Retail,Consumer Discretionary
+1663,VPG,511.78M,Scientific & Technical Instruments,Technology
+1664,NWAX,511.45M,Shell Companies,Financials
+1665,UP,510.25M,Airports & Air Services,Industrials
+1666,PSTL,509.77M,REIT - Office,Real Estate
+1667,HLLY,509.31M,Auto Parts,Consumer Discretionary
+1668,SB,505.46M,Marine Shipping,Industrials
+1669,FFWM,502.69M,Banks - Regional,Financials
+1670,FTK,498.58M,Oil & Gas Equipment & Services,Energy
+1671,KOS,495.07M,Oil & Gas Exploration & Production,Energy
+1672,MCS,492.65M,Entertainment,Communication Services
+1673,EHAB,491.90M,Medical Care Facilities,Healthcare
+1674,DIN,490.55M,Restaurants,Consumer Discretionary
+1675,CMTG,489.36M,REIT - Mortgage,Real Estate
+1676,WOLF,488.07M,Semiconductors,Technology
+1677,GMRE,487.29M,REIT - Healthcare Facilities,Real Estate
+1678,PSFE,487.29M,Software - Infrastructure,Technology
+1679,KRSP,478.89M,Shell Companies,Financials
+1680,MOV,476.08M,Luxury Goods,Consumer Discretionary
+1681,PACK,474.20M,Packaging & Containers,Consumer Discretionary
+1682,ANRO,470.97M,Biotechnology,Healthcare
+1683,EBF,469.54M,Business Equipment & Supplies,Industrials
+1684,AAM,467.00M,Shell Companies,Financials
+1685,HKD,463.56M,Software - Application,Technology
+1686,MSB,459.73M,Steel,Materials
+1687,MTW,458.82M,Farm & Heavy Construction Machinery,Industrials
+1688,OLP,453.25M,REIT - Diversified,Real Estate
+1689,ASC,452.96M,Marine Shipping,Industrials
+1690,EVH,450.87M,Health Information Services,Healthcare
+1691,CAL,450.47M,Apparel Retail,Consumer Discretionary
+1692,MLR,447.31M,Auto Parts,Consumer Discretionary
+1693,EAF,446.43M,Electrical Equipment & Parts,Industrials
+1694,TRC,443.62M,Conglomerates,Industrials
+1695,CANG,440.73M,Capital Markets,Financials
+1696,ZIP,439.16M,Internet Content & Information,Communication Services
+1697,NMG,436.94M,Other Industrial Metals & Mining,Materials
+1698,DDL,436.11M,Grocery Stores,Consumer Staples
+1699,BBBY,435.81M,Specialty Retail,Consumer Discretionary
+1700,FPI,435.74M,REIT - Specialty,Real Estate
+1701,ASIX,435.20M,Chemicals,Materials
+1702,EB,433.19M,Internet Content & Information,Communication Services
+1703,ORN,432.53M,Engineering & Construction,Industrials
+1704,WOW,429.04M,Telecom Services,Communication Services
+1705,CYH,426.97M,Medical Care Facilities,Healthcare
+1706,BOC,426.51M,Conglomerates,Industrials
+1707,FVR,424.44M,REIT - Diversified,Real Estate
+1708,OIS,423.00M,Oil & Gas Equipment & Services,Energy
+1709,HSHP,421.50M,Marine Shipping,Industrials
+1710,NGS,420.18M,Oil & Gas Equipment & Services,Energy
+1711,CHCT,411.04M,REIT - Healthcare Facilities,Real Estate
+1712,PKE,409.86M,Aerospace & Defense,Industrials
+1713,DBI,409.50M,Footwear & Accessories,Consumer Discretionary
+1714,TCI,409.33M,Real Estate Services,Real Estate
+1715,ZEPP,408.07M,Consumer Electronics,Technology
+1716,HVT.A,406.78M,Home Improvement Retail,Consumer Discretionary
+1717,OWLT,404.33M,Medical Devices,Healthcare
+1718,HVT,403.42M,Home Improvement Retail,Consumer Discretionary
+1719,YSG,403.28M,Household & Personal Products,Consumer Staples
+1720,RYAM,400.02M,Chemicals,Materials
+1721,WNC,398.48M,Farm & Heavy Construction Machinery,Industrials
+1722,CODI,398.00M,Conglomerates,Industrials
+1723,AII,398.00M,Insurance - Property & Casualty,Financials
+1724,PSBD,394.70M,Asset Management,Financials
+1725,CMDB,391.98M,Marine Shipping,Industrials
+1726,FET,391.29M,Oil & Gas Equipment & Services,Energy
+1727,NOA,390.11M,Oil & Gas Equipment & Services,Energy
+1728,RM,390.02M,Credit Services,Financials
+1729,RC,389.74M,REIT - Mortgage,Real Estate
+1730,NLOP,389.31M,REIT - Office,Real Estate
+1731,SMRT,388.81M,Software - Application,Technology
+1732,LND,388.37M,Farm Products,Consumer Staples
+1733,MG,388.04M,Security & Protection Services,Industrials
+1734,SGU,387.97M,Oil & Gas Refining & Marketing,Energy
+1735,BGS,385.49M,Packaged Foods,Consumer Staples
+1736,MBI,384.26M,Insurance - Specialty,Financials
+1737,PNNT,383.61M,Asset Management,Financials
+1738,SITC,382.98M,REIT - Retail,Real Estate
+1739,MEC,381.99M,Metal Fabrication,Industrials
+1740,YRD,381.05M,Credit Services,Financials
+1741,XPOF,380.65M,Leisure,Consumer Discretionary
+1742,KNOP,375.23M,Oil & Gas Midstream,Energy
+1743,USNA,373.66M,Packaged Foods,Consumer Staples
+1744,SCM,373.11M,Asset Management,Financials
+1745,GNE,373.05M,Utilities - Regulated Electric,Utilities
+1746,SAR,372.48M,Asset Management,Financials
+1747,BKKT,370.50M,Software - Infrastructure,Technology
+1748,KFS,370.35M,Auto & Truck Dealerships,Consumer Discretionary
+1749,GPRK,370.17M,Oil & Gas Exploration & Production,Energy
+1750,EGY,368.55M,Oil & Gas Exploration & Production,Energy
+1751,NC,366.40M,Thermal Coal,Energy
+1752,LXFR,366.35M,Specialty Industrial Machinery,Industrials
+1753,OSG,365.83M,Insurance - Specialty,Financials
+1754,VHI,365.24M,Chemicals,Materials
+1755,FCRS,363.33M,Shell Companies,Financials
+1756,ONIT,359.26M,Mortgage Finance,Financials
+1757,IPI,359.10M,Agricultural Inputs,Materials
+1758,DAVA,351.93M,Software - Infrastructure,Technology
+1759,CLDT,345.69M,REIT - Hotel & Motel,Real Estate
+1760,SOUL,343.61M,Shell Companies,Financials
+1761,NREF,343.22M,REIT - Mortgage,Real Estate
+1762,AVBC,343.00M,Banks - Regional,Financials
+1763,MLP,342.91M,Real Estate Services,Real Estate
+1764,ACCO,342.07M,Business Equipment & Supplies,Industrials
+1765,SBXE,340.82M,Shell Companies,Financials
+1766,AUNA,340.46M,Medical Care Facilities,Healthcare
+1767,LZM,339.33M,Other Industrial Metals & Mining,Materials
+1768,SMC,334.44M,Oil & Gas Midstream,Energy
+1769,HYAC,330.56M,Shell Companies,Financials
+1770,OOMA,328.29M,Software - Application,Technology
+1771,QUAD,326.66M,Specialty Business Services,Industrials
+1772,RAC,319.10M,Shell Companies,Financials
+1773,CBAN,318.36M,Banks - Regional,Financials
+1774,GFR,317.56M,Oil & Gas Exploration & Production,Energy
+1775,SPIR,315.79M,Specialty Business Services,Industrials
+1776,MPX,313.24M,Recreational Vehicles,Consumer Discretionary
+1777,JACS,308.62M,Shell Companies,Financials
+1778,BNED,307.68M,Specialty Retail,Consumer Discretionary
+1779,BRCC,306.90M,Packaged Foods,Consumer Staples
+1780,RNGR,306.27M,Oil & Gas Equipment & Services,Energy
+1781,XYF,301.80M,Credit Services,Financials
+1782,AGL,301.40M,Medical Care Facilities,Healthcare
+1783,SI,300.48M,Medical - Specialties,Healthcare
+1784,BRT,300.15M,REIT - Residential,Real Estate
+1785,JENA,295.26M,Shell Companies,Financials
+1786,OEC,293.66M,Specialty Chemicals,Materials
+1787,CLW,287.17M,Paper & Paper Products,Materials
+1788,ACRE,286.66M,REIT - Mortgage,Real Estate
+1789,ZH,286.16M,Internet Content & Information,Communication Services
+1790,COSO,285.70M,Banks - Regional,Financials
+1791,XPER,284.27M,Software - Application,Technology
+1792,SPMC,283.68M,Asset Management,Financials
+1793,EVC,283.39M,Advertising Agencies,Communication Services
+1794,CIO,280.53M,REIT - Office,Real Estate
+1795,NL,279.98M,Security & Protection Services,Industrials
+1796,SEG,276.29M,Real Estate Services,Real Estate
+1797,RMAX,276.26M,Real Estate Services,Real Estate
+1798,PAII,275.69M,Shell Companies,Financials
+1799,SAC,275.52M,Shell Companies,Financials
+1800,EIC,274.80M,Asset Management,Financials
+1801,SJT,270.33M,Oil & Gas Exploration & Production,Energy
+1802,VACI,269.94M,Shell Companies,Financials
+1803,ASPN,269.02M,Building Products & Equipment,Industrials
+1804,SBXD,268.80M,Shell Companies,Financials
+1805,TPVG,267.85M,Asset Management,Financials
+1806,SLQT,267.48M,Insurance Brokers,Financials
+1807,MITT,267.29M,REIT - Mortgage,Real Estate
+1808,YCY,265.02M,Shell Companies,Financials
+1809,GCO,261.72M,Apparel Retail,Consumer Discretionary
+1810,PINE,261.60M,REIT - Retail,Real Estate
+1811,CVEO,259.90M,Lodging,Consumer Discretionary
+1812,TG,259.11M,Metal Fabrication,Industrials
+1813,CIA,258.53M,Insurance - Life,Financials
+1814,NRDY,256.65M,Software - Application,Technology
+1815,WTI,255.90M,Oil & Gas Exploration & Production,Energy
+1816,ARL,255.20M,Real Estate Services,Real Estate
+1817,DDD,254.26M,Computer Hardware,Technology
+1818,ONTF,253.48M,Software - Application,Technology
+1819,LANV,251.43M,Luxury Goods,Consumer Discretionary
+1820,MEI,251.40M,Electronic Components,Technology
+1821,DOUG,250.47M,Real Estate Services,Real Estate
+1822,TRAK,246.25M,Software - Application,Technology
+1823,CBNA,243.51M,Banks - Regional,Financials
+1824,COPL,242.98M,Shell Companies,Financials
+1825,JELD,238.35M,Building Products & Equipment,Industrials
+1826,OMI,238.08M,Medical Distribution,Healthcare
+1827,HBB,229.34M,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1828,AOMR,222.86M,REIT - Mortgage,Real Estate
+1829,JILL,215.09M,Apparel Retail,Consumer Discretionary
+1830,UIS,211.07M,Information Technology Services,Technology
+1831,SPCE,206.98M,Aerospace & Defense,Industrials
+1832,CHPT,206.96M,Specialty Retail,Consumer Discretionary
+1833,CMCM,205.24M,Internet Content & Information,Communication Services
+1834,FC,201.91M,Education & Training Services,Consumer Staples
+1835,SRG,201.64M,Real Estate Services,Real Estate
+1836,ZVIA,198.39M,Beverages - Non-Alcoholic,Consumer Staples
+1837,AMPY,196.92M,Oil & Gas Exploration & Production,Energy
+1838,DSX,194.49M,Marine Shipping,Industrials
+1839,EARN,194.04M,Asset Management,Financials
+1840,BHR,194.03M,REIT - Hotel & Motel,Real Estate
+1841,SMHI,191.94M,Marine Shipping,Industrials
+1842,AIIA,191.74M,Shell Companies,Financials
+1843,FOA,186.24M,Credit Services,Financials
+1844,PERF,177.22M,Software - Application,Technology
+1845,MDV,175.77M,REIT - Industrial,Real Estate
+1846,ALTG,175.68M,Rental & Leasing Services,Industrials
+1847,GHG,173.61M,Lodging,Consumer Discretionary
+1848,SRI,169.22M,Auto Parts,Consumer Discretionary
+1849,ACR,166.76M,REIT - Mortgage,Real Estate
+1850,STEM,165.87M,Utilities - Renewable,Utilities
+1851,VLN,165.32M,Semiconductors,Technology
+1852,GHI,154.47M,Mortgage Finance,Financials
+1853,COOK,151.41M,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1854,FF,149.37M,Specialty Chemicals,Materials
+1855,TBI,148.50M,Staffing & Employment Services,Industrials
+1856,WHG,147.23M,Asset Management,Financials
+1857,CLPR,146.08M,REIT - Residential,Real Estate
+1858,DLNG,138.22M,Oil & Gas Midstream,Energy
+1859,SRFM,132.14M,Airlines,Industrials
+1860,RPT,126.75M,REIT - Mortgage,Real Estate
+1861,GPMT,126.57M,REIT - Mortgage,Real Estate
+1862,MED,126.51M,Personal Services,Consumer Discretionary
+1863,AKA,124.53M,Apparel Retail,Consumer Discretionary
+1864,AVD,123.12M,Agricultural Inputs,Materials
+1865,IH,120.15M,Education & Training Services,Consumer Staples
+1866,BARK,114.21M,Specialty Retail,Consumer Discretionary
+1867,ONL,112.35M,REIT - Office,Real Estate
+1868,ANVS,110.25M,Biotechnology,Healthcare
+1869,AXR,108.75M,Real Estate - Development,Real Estate
+1870,PEW,104.64M,Aerospace & Defense,Industrials
+1871,CHGG,104.48M,Education & Training Services,Consumer Staples
+1872,CURV,102.17M,Apparel Retail,Consumer Discretionary
+1873,SOL,99.56M,Solar,Technology
+1874,MX,99.31M,Semiconductors,Technology
+1875,SPRU,97.75M,Solar,Technology
+1876,SRL,95.60M,Capital Markets,Financials
+1877,CHMI,95.07M,REIT - Mortgage,Real Estate
+1878,SQNS,92.31M,Semiconductors,Technology
+1879,TSQ,89.38M,Advertising Agencies,Communication Services
+1880,SKLZ,89.08M,Electronic Gaming & Multimedia,Communication Services
+1881,GCTS,81.65M,Semiconductors,Technology
+1882,LFT,80.38M,REIT - Mortgage,Real Estate
+1883,STG,78.14M,Education & Training Services,Consumer Staples
+1884,KORE,77.00M,Telecom Services,Communication Services
+1885,AMTD,76.71M,Asset Management,Financials
+1886,AP,76.12M,Metal Fabrication,Industrials
+1887,RFL,75.94M,Real Estate Services,Real Estate
+1888,AMWL,75.64M,Health Information Services,Healthcare
+1889,DHX,70.29M,Software - Application,Technology
+1890,TISI,69.45M,Specialty Business Services,Industrials
+1891,BEDU,66.67M,Education & Training Services,Consumer Staples
+1892,OPAD,66.16M,Real Estate Services,Real Estate
+1893,PSQH,65.20M,Software - Application,Technology
+1894,UFI,65.00M,Textile Manufacturing,Consumer Discretionary
+1895,CATO,64.17M,Apparel Retail,Consumer Discretionary
+1896,VATE,61.86M,Engineering & Construction,Industrials
+1897,PVL,59.99M,Oil & Gas Exploration & Production,Energy
+1898,NRT,57.26M,Oil & Gas Exploration & Production,Energy
+1899,TLYS,56.83M,Apparel Retail,Consumer Discretionary
+1900,LOCL,55.45M,Farm Products,Consumer Staples
+1901,GROV,53.39M,Household & Personal Products,Consumer Staples
+1902,SKIL,53.08M,Education & Training Services,Consumer Staples
+1903,TGE,50.40M,Asset Management,Financials
+1904,BGSF,49.73M,Staffing & Employment Services,Industrials
+1905,VOC,49.68M,Oil & Gas Exploration & Production,Energy
+1906,CRT,49.02M,Oil & Gas Exploration & Production,Energy
+1907,WBX,47.65M,Electronic Components,Technology
+1908,PRT,47.08M,Oil & Gas Exploration & Production,Energy
+1909,CULP,47.02M,Textile Manufacturing,Consumer Discretionary
+1910,SST,42.79M,Specialty Business Services,Industrials
+1911,GWH,42.27M,Electrical Equipment & Parts,Industrials
+1912,CNF,42.04M,Mortgage Finance,Financials
+1913,LITB,33.28M,Apparel Manufacturing,Consumer Discretionary
+1914,AHT,28.94M,REIT - Hotel & Motel,Real Estate
+1915,FEDU,28.56M,Education & Training Services,Consumer Staples
+1916,NOTE,28.12M,Information Technology Services,Technology
+1917,NTZ,26.10M,"Furnishings, Fixtures & Appliances",Consumer Discretionary
+1918,SLAI,25.40M,Information Technology Services,Technology
+1919,FENG,24.38M,Internet Content & Information,Communication Services
+1920,EQS,23.88M,Asset Management,Financials
+1921,TSE,22.95M,Specialty Chemicals,Materials
+1922,SBDS,22.00M,Internet Retail,Consumer Discretionary
+1923,MOGU,21.99M,Internet Retail,Consumer Discretionary
+1924,NYC,21.14M,Real Estate Services,Real Estate
+1925,ALUR,20.59M,Medical Devices,Healthcare
+1926,CCM,17.89M,Medical Care Facilities,Healthcare
+1927,RBOT,17.62M,Medical Devices,Healthcare
+1928,NINE,15.45M,Oil & Gas Equipment & Services,Energy
+1929,SOS,11.97M,Capital Markets,Financials
+1930,CRNG,10.78M,-,-
+1931,MTR,8.81M,Oil & Gas Exploration & Production,Energy
+1932,ELC,-,Regulated Electric,Utilities

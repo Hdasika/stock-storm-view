@@ -14,7 +14,7 @@ import plotly.graph_objs as go
 from services.cache import get_or_set, get_cache_info
 from adapters.yahoo_adapter import fetch_timeseries
 from adapters.finviz_adapter import fetch_snapshot
-from pages import sector_highs
+from pages import sector_highs, stock_magic
 
 # Configure logging
 logging.basicConfig(
@@ -49,6 +49,7 @@ app.layout = dbc.Container([
             dbc.Nav([
                 dbc.NavItem(dbc.NavLink("Dashboard", href="/", id="nav-dashboard", active=True)),
                 dbc.NavItem(dbc.NavLink("52 Week Highs by Sector", href="/sector-highs", id="nav-sector-highs")),
+                dbc.NavItem(dbc.NavLink("🎯 Stock Magic", href="/stock-magic", id="nav-stock-magic")),
             ], pills=True, className="mb-3 mt-3")
         ])
     ]),
@@ -88,6 +89,8 @@ def display_page(pathname):
     """Route to different pages based on URL."""
     if pathname == '/sector-highs':
         return sector_highs.get_layout(), "52 Week Highs by Sector Analysis"
+    elif pathname == '/stock-magic':
+        return stock_magic.get_layout(), "Stock Pick Performance Analysis"
     else:
         # Default dashboard content
         return get_dashboard_layout(), "Real-time market data from Yahoo Finance & Finviz"
@@ -96,14 +99,17 @@ def display_page(pathname):
 # Navigation active state callback
 @app.callback(
     [Output('nav-dashboard', 'active'),
-     Output('nav-sector-highs', 'active')],
+     Output('nav-sector-highs', 'active'),
+     Output('nav-stock-magic', 'active')],
     Input('url', 'pathname')
 )
 def update_nav_active(pathname):
     """Update navigation active state based on current page."""
     if pathname == '/sector-highs':
-        return False, True
-    return True, False
+        return False, True, False
+    elif pathname == '/stock-magic':
+        return False, False, True
+    return True, False, False
 
 
 def get_dashboard_layout():
